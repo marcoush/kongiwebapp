@@ -1,0 +1,176 @@
+{
+  "version": "2026-11-23.2",
+  "reviewed_at": "2026-11-23",
+  "coverage": {
+    "federal": "Aufzugsprüfungen: orientierende Fristen",
+    "states": {
+      "BW": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "BY": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "BE": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "BB": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "HB": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "HH": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "HE": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "MV": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "NI": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "NW": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "RP": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "SL": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "SN": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "ST": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "SH": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung.",
+      "TH": "Recherchierter Grundbestand mit explizitem Prüfstatus; keine vollständige Objektprüfung."
+    },
+    "other_states": "Alle16Länder mit Grundprofil; unbestätigte Detailfristen bleiben zu klären.",
+    "state_profiles": "config/state-regulations.json"
+  },
+  "result_policy": {
+    "step_order": [
+      "complete_assets",
+      "assess_inspections",
+      "operator_and_fire_prevention"
+    ],
+    "step_states": {
+      "action": "Handlungsbedarf",
+      "clear": "Im Kurzcheck kein Handlungsbedarf erkannt",
+      "unknown": "Zu klären"
+    },
+    "checkmark_requires": "Ein bewerteter negativer Befund im Regelumfang, nicht bloß eine leere Liste oder unbekannte Angaben.",
+    "unlisted_asset": "Als möglicherweise vorhanden / Bestand klären führen. Prüfung nur unter der Bedingung, dass die Anlage vorhanden und die Vorschrift anwendbar ist.",
+    "deadline": "Ohne Leistungsdatum keine Fälligkeit oder Überfälligkeit bestimmen.",
+    "protected_preview": "Vernebelte Daten sind Musterdaten. Später geschützte echte Auswertungen nicht als bloß CSS-vernebelte Klartexte an den Browser senden.",
+    "step_titles": [
+      "Anlagen vervollständigen",
+      "Sachverständigenprüfungen einleiten",
+      "Betreiberpflichten & Gefahrenverhütung klären"
+    ],
+    "step_tables": {
+      "visible_rows_default": 3,
+      "expandable": true,
+      "blurred": false
+    }
+  },
+  "required_input_extensions": [
+    "object_name_optional",
+    "garage_area_m2_optional",
+    "garage_enclosure_optional",
+    "commercial_area_m2_optional",
+    "building_height_m_optional"
+  ],
+  "rules": [
+    {
+      "id": "DE-LIFT-INSPECTION",
+      "enabled": true,
+      "jurisdiction": "DE",
+      "asset": "Aufzug",
+      "source_id": "DE-BETRSICHV",
+      "reference": "Anhang 2 Abschnitt 2 Nummern 2, 4.1 und 4.3",
+      "applicability": "Aufzugsanlage fällt unter Anhang 2 Abschnitt 2 Nummer 2; Art der Anlage bestätigen.",
+      "measures": [
+        {
+          "type": "Prüfung",
+          "name": "Hauptprüfung",
+          "interval": "Höchstens 2 Jahre; kürzere Fristen möglich",
+          "max_months": 24
+        },
+        {
+          "type": "Prüfung",
+          "name": "Zwischenprüfung",
+          "interval": "In der Mitte zwischen zwei Hauptprüfungen"
+        }
+      ]
+    },
+    {
+      "id": "NW-PRUEFVO-TECHNICAL",
+      "enabled": true,
+      "jurisdiction": "NW",
+      "source_id": "NW-PRUEFVO",
+      "reference": "§ 1 Abs. 1 und § 2 Abs. 1",
+      "applicability": "Anwendungsbereich des § 1 und konkrete Anlagenart müssen gemeinsam zutreffen; Sonderbaustatus allein genügt nicht.",
+      "groups": [
+        {
+          "numbers": "1–8",
+          "max_months": 36,
+          "interval": "Höchstens 3 Jahre bei Anwendbarkeit",
+          "examples": [
+            "CO-Warnanlagen in geschlossenen Großgaragen",
+            "Maschinelle Lüftung in geschlossenen Mittel- und Großgaragen",
+            "Sicherheitsbeleuchtungsanlagen",
+            "Brandmelde- und Alarmierungsanlagen"
+          ]
+        },
+        {
+          "numbers": "9–11",
+          "max_months": 72,
+          "interval": "Höchstens 6 Jahre bei Anwendbarkeit",
+          "examples": [
+            "Elektrische Anlagen im geregelten Umfang",
+            "Natürliche Rauchabzugsanlagen",
+            "Ortsfeste nicht-selbsttätige Feuerlöschanlagen"
+          ]
+        }
+      ],
+      "exclusion": "Keine pauschale Dreijahrespflicht für alle Anlagen und Gebäude; Wartung ist davon getrennt."
+    },
+    {
+      "id": "NW-GARAGE-CATEGORIES",
+      "enabled": true,
+      "jurisdiction": "NW",
+      "source_id": "NW-SBAUVO",
+      "reference": "§ 122 Abs. 1",
+      "area_basis": "Nutzfläche der Garage, nicht Gesamtgebäudefläche",
+      "categories": [
+        {
+          "name": "Kleingarage",
+          "max_m2_inclusive": 100
+        },
+        {
+          "name": "Mittelgarage",
+          "min_m2_exclusive": 100,
+          "max_m2_inclusive": 1000
+        },
+        {
+          "name": "Großgarage",
+          "min_m2_exclusive": 1000
+        }
+      ]
+    },
+    {
+      "id": "NW-FIRE-PREVENTION",
+      "enabled": true,
+      "jurisdiction": "NW",
+      "source_id": "NW-BHKG",
+      "reference": "§ 26 Abs. 1 und 2",
+      "applicability": "Erhöhte Brand-/Explosionsgefährdung oder mögliche Gefährdung vieler Menschen oder bedeutender Sachwerte; objektspezifische Einordnung durch zuständige Gemeinde.",
+      "interval": "Nach Gefährdungsgrad, längstens 6 Jahre",
+      "max_months": 72,
+      "authority": "Gemeinde / zuständige Brandschutzstelle",
+      "output": "Relevanz einer Brandverhütungsschau und örtliche Einstufung klären; keinen automatischen Besuchstermin oder jährliche Eigenprüfung daraus ableiten."
+    },
+    {
+      "id": "NW-OPERATOR-DUTIES",
+      "enabled": true,
+      "jurisdiction": "NW",
+      "source_id": "NW-PRUEFVO",
+      "reference": "§ 2 Abs. 2",
+      "applicability": "Nur bei Anlagen im Anwendungsbereich der PrüfVO NRW.",
+      "output": "Prüfungen veranlassen, Unterlagen bereithalten, Mängelbeseitigung organisieren und Berichte entsprechend den Vorgaben aufbewahren. Ohne Nachweise keine Erfüllung oder Verletzung feststellen."
+    }
+  ],
+  "hypotheses": [
+    {
+      "id": "UNLISTED-LIFT",
+      "trigger": "Großes oder hohes Gebäude, kein Aufzug angegeben",
+      "output": "Aufzug im Bestand abgleichen",
+      "asset_state": "possible",
+      "cannot_conclude": "Keine Aufzugspflicht allein aus einer unscharfen Größenangabe ableiten."
+    },
+    {
+      "id": "UNLISTED-GARAGE-SYSTEMS",
+      "trigger": "Tiefgarage angegeben, Ausstattung nicht vollständig beschrieben",
+      "output": "Lüftung, CO-Warnung, Tore und weitere Sicherheitstechnik im Bestand abgleichen",
+      "asset_state": "possible",
+      "cannot_conclude": "Nicht behaupten, dass alle genannten Anlagen vorhanden oder vorgeschrieben sind."
+    }
+  ]
+}

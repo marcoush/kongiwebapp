@@ -1,0 +1,10 @@
+{
+  "version": "2026-11-24.1",
+  "missing_asset_warning_threshold": 3,
+  "asset_warning_source": "Anlagen in der Analyse als nicht in der Nutzerliste enthalten markiert",
+  "icons": {
+    "missing_assets": "triangle-alert",
+    "inspections": "lightbulb",
+    "operator_duties": "lightbulb"
+  }
+}

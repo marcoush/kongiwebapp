@@ -1,0 +1,35 @@
+{
+  "version": "2026-11-23.1",
+  "scope_note": "Im Umfang dieses Kurzchecks; keine Bestätigung der vollständigen Pflichterfüllung.",
+  "unknown_policy": "Fehlende oder nicht abgedeckte Angaben führen zu Klärungsbedarf, niemals automatisch zu Entwarnung oder dringendem Handlungsbedarf.",
+  "statuses": [
+    {
+      "id": "urgent",
+      "label": "Es besteht dringender Handlungsbedarf",
+      "color_name": "orange",
+      "colors": {"background": "#ffdfbd", "foreground": "#71380b", "accent": "#b25713"},
+      "definition": "Konkrete, belegte Hinweise erfordern kurzfristiges fachliches Handeln. Gebäudenutzung, vermutete Anlagen oder fehlende Unterlagen allein begründen diese Stufe nicht."
+    },
+    {
+      "id": "action_required",
+      "label": "Es besteht Handlungsbedarf",
+      "color_name": "gelb",
+      "colors": {"background": "#fff1ba", "foreground": "#624c0a", "accent": "#98730c"},
+      "definition": "Mindestens ein relevanter Handlungs- oder Klärungsbedarf ist erkennbar. Das kann die Bestandsaufnahme oder die Klärung der Anwendbarkeit einer Pflicht sein; es beweist keinen Verstoß."
+    },
+    {
+      "id": "low",
+      "label": "Es besteht geringer Handlungsbedarf",
+      "color_name": "hellgrün",
+      "colors": {"background": "#e2efcf", "foreground": "#385023", "accent": "#5b7c3a"},
+      "definition": "Nur begrenzte Ergänzungs- oder Optimierungsaufgaben sind innerhalb des abgedeckten Kurzchecks erkennbar. Relevante unbekannte Pflichtfragen dürfen nicht heruntergestuft werden."
+    },
+    {
+      "id": "none",
+      "label": "Es besteht kein Handlungsbedarf",
+      "color_name": "sattes_grün",
+      "colors": {"background": "#237047", "foreground": "#ffffff", "accent": "#ffffff"},
+      "definition": "Alle im Kurzcheck anwendbaren Regeln konnten anhand ausreichender Angaben bewertet werden und ergeben keinen Handlungs- oder Klärungsbedarf. Keine Aussage über nicht geprüfte Themen, Fristeinhaltung oder vollständige Betreiberpflichten."
+    }
+  ]
+}

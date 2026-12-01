@@ -1,0 +1,966 @@
+{
+  "retrieved_at": "2026-11-23",
+  "coverage_note": "Recherchierte Ländergrundlagen aller 16 Bundesländer plus ausgewählte Bundesregeln; lokale Speicherung und Prüfungstiefe je Quelle dokumentiert.",
+  "sources": [
+    {
+      "id": "bw_fire",
+      "url": "https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000034571",
+      "title": "VwV-Brandverhütungsschau, Fassung 16.12.2020, gültig bis 31.01.2028",
+      "references": [
+        "Nr. 1–3",
+        "Nr. 4.1",
+        "Nr. 5–7"
+      ],
+      "evidence": "The official search index exposes the text; direct open required JavaScript. Nr. 5.1 specifies a maximum five-year interval; Nr. 4.1 assigns the task to the lower building authority.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/bw_fire.source.html",
+      "sha256": "d9a3cf86083c2f0be3be165d97b30c1ae7a673024eeafc20f390b8afce6b7882",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://www.landesrecht-bw.de/bsbw/document/VVBW-VVBW000034571",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "bw_fire_exceptions",
+      "url": "https://gewerbeaufsicht.baden-wuerttemberg.de/documents/20121/49165/4_2_1.pdf/5b3095f1-7dfd-51ea-1a29-b1fa83cefc65?download=true&t=1723196902448&version=1.0",
+      "title": "Official VwV-Brandverhütungsschau PDF",
+      "references": [
+        "Nr. 3"
+      ],
+      "evidence": "Nr. 3 identifies federal buildings and above-ground buildings under mining authority supervision as exceptions where operator responsibility ensures required safety.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/bw_fire_exceptions.pdf",
+      "sha256": "4a4ab28ba1ab378f8d00b58644ba2cd38f54b5a8ffb9b01cff3788620f6a48f1",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://gewerbeaufsicht.baden-wuerttemberg.de/documents/20121/49165/4_2_1.pdf/5b3095f1-7dfd-51ea-1a29-b1fa83cefc65?download=true&t=1723196902448&version=1.0",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "bw_gavo",
+      "url": "https://www.landesrecht-bw.de/bsbw/document/jlr-NNLBW00007EED/part/X",
+      "title": "Garagenverordnung (GaVO)",
+      "references": [
+        "§ 16",
+        "§ 19"
+      ],
+      "evidence": "§16 requires listed technical installations in closed medium and large garages to be examined initially, after substantial changes and every three years.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/bw_gavo.source.html",
+      "sha256": "d9a3cf86083c2f0be3be165d97b30c1ae7a673024eeafc20f390b8afce6b7882",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://www.landesrecht-bw.de/bsbw/document/jlr-NNLBW00007EED/part/X",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "bw_vstaett",
+      "url": "https://www.landesrecht-bw.de/bsbw/?docId=jlr-VSt%C3%A4ttVBWpP37&query=JURISLINK%3A%22VSt%C3%A4ttV+BW+%C2%A7+37%22",
+      "title": "Versammlungsstättenverordnung §37 Prüfungen",
+      "references": [
+        "§ 37 Abs. 1–8"
+      ],
+      "evidence": "Listed installations and lightning protection are inspected before commissioning, after substantial alteration and within three years; lightning protection uses Sachkundige, other listed installations recognized experts.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/bw_vstaett.source.html",
+      "sha256": "d9a3cf86083c2f0be3be165d97b30c1ae7a673024eeafc20f390b8afce6b7882",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://www.landesrecht-bw.de/bsbw/?docId=jlr-VSt%C3%A4ttVBWpP37&query=JURISLINK%3A%22VSt%C3%A4ttV+BW+%C2%A7+37%22",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "bw_vkvo",
+      "url": "https://gewerbeaufsicht.baden-wuerttemberg.de/documents/20121/49165/2_2_09.pdf/c0fa6727-5cba-79a6-9928-b206c6ed3bae?download=true&t=1702286704646&version=1.0",
+      "title": "Verkaufsstättenverordnung, amended 12.06.2025",
+      "references": [
+        "§ 1",
+        "§ 30"
+      ],
+      "evidence": "Official text identifies a separate §30 inspection provision. Its complete operative inspection text was not retrieved during this review.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/bw_vkvo.pdf",
+      "sha256": "80b621d11a1305f051e8f2327ee95f4031128a18121786c7fa486882c2366156",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://gewerbeaufsicht.baden-wuerttemberg.de/documents/20121/49165/2_2_09.pdf/c0fa6727-5cba-79a6-9928-b206c6ed3bae?download=true&t=1702286704646&version=1.0",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "by_fire",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BayFBV/true?view=Print",
+      "title": "Verordnung über die Feuerbeschau (FBV), current from 01.08.2025",
+      "references": [
+        "§§ 1–7"
+      ],
+      "evidence": "§2 now addresses Sonderbauten and other structures with concrete indications of serious danger. §3 assigns municipal responsibility and discretion; concrete dangerous conditions trigger inspection.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/by_fire.source.html",
+      "sha256": "2ce971cd06e8282be83a803927620474ac0f14855142ff5293828291afbfb8b1",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gesetze-bayern.de/Content/Document/BayFBV/true?view=Print",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "by_tech_scope",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BaySPruefV-1",
+      "title": "Sicherheitsanlagen-Prüfverordnung §1",
+      "references": [
+        "§ 1 Abs. 1–2"
+      ],
+      "evidence": "Scope depends on required/requested/fire-safety-proof installations in Sonderbauten and medium/large garages; industrial buildings may receive an alternative-assurance exception.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/by_tech_scope.source.html",
+      "sha256": "37962946e8e7023cccd31e410d144bf17f54d209c47421c00bb5d53e0f20b343",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gesetze-bayern.de/Content/Document/BaySPruefV-1",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "by_tech",
+      "url": "https://www.gesetze-bayern.de/Content/Document/BaySPruefV-2",
+      "title": "Sicherheitsanlagen-Prüfverordnung §2",
+      "references": [
+        "§ 2 Abs. 1–7"
+      ],
+      "evidence": "Seven specified installation types require expert examination before first commissioning, after substantial change and within three years. Five-year document retention is distinct from the inspection interval.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/by_tech.source.html",
+      "sha256": "7d0288f58b136ece161cdc613b4d0f7e09d3c84408bd90aa08a3a5b41d0e0cbf",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.gesetze-bayern.de/Content/Document/BaySPruefV-2",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "be_fire",
+      "url": "https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/bauaufsicht-wohnungsaufsicht-denkmalschutz/artikel.187780.php",
+      "title": "Berlin district authority: Brandsicherheitsschau und Betriebsüberwachung",
+      "references": [
+        "Allgemeine Informationen",
+        "Hinweise",
+        "Unterlagen"
+      ],
+      "evidence": "The building authority conducts the inspection, potentially involving Berlin Fire Brigade and the owner; operators provide fire-safety and escape plans and technical inspection evidence.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/be_fire.source.html",
+      "sha256": "6aec3b9edb8574e1fcb656c4e855390e904a899a800964465b9b2736b23109b5",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.berlin.de/ba-marzahn-hellersdorf/politik-und-verwaltung/aemter/stadtentwicklungsamt/bauaufsicht-wohnungsaufsicht-denkmalschutz/artikel.187780.php",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "be_fire_interval",
+      "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-21181.pdf",
+      "title": "Official Berlin parliamentary answer S19-21181",
+      "references": [
+        "discussion of §5 Abs.2 BetrVO"
+      ],
+      "evidence": "The official answer confirms that §5(2) listed building types are inspected by the building authority at least once within five years. Other buildings do not automatically receive periodic authority checks.",
+      "reviewed_at": "2026-11-23",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "id": "be_ordinance_index",
+      "url": "https://www.berlin.de/sen/stadt/service/rechtsvorschriften/bereich-bauen/bauaufsicht/verordnungen/",
+      "title": "Berlin Senatsverwaltung: current ordinances index",
+      "references": [
+        "Verordnung über den Betrieb von baulichen Anlagen"
+      ],
+      "evidence": "Lists BetrVO dated 10.10.2007, last amended 10.05.2019; official law portal redirected without readable operative text.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/be_ordinance_index.source.html",
+      "sha256": "61871ccf6d85fb6ff4816d8685e6946e93d88bbce3bb41d3727e1ea70e4914c6",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.berlin.de/sen/stadt/service/rechtsvorschriften/bereich-bauen/bauaufsicht/verordnungen/",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "be_tech_primary",
+      "url": "https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksamt/beschluesse-des-bezirksamts/2021/20-04-2021-brandschutz-an-pankower-schulen.pdf",
+      "title": "Bezirksamt Pankow: Brandschutz an Pankower Schulen",
+      "references": [
+        "technical examinations under §2 Abs.4 BetrVO"
+      ],
+      "evidence": "District government describes the three-year technical examination cycle in its schools. This is primary administrative corroboration, not a substitute for retrieving the current full §2.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/be_tech_primary.pdf",
+      "sha256": "2641d4900b087314c2f5acdae9f29a05c904049cc077f48d2fcf774517898e8b",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.berlin.de/ba-pankow/politik-und-verwaltung/bezirksamt/beschluesse-des-bezirksamts/2021/20-04-2021-brandschutz-an-pankower-schulen.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "bb_fire",
+      "url": "https://bravors.brandenburg.de/verordnungen/brvschv",
+      "title": "Brandverhütungsschauverordnung (BrVSchV), amended 05.03.2024",
+      "references": [
+        "§§ 2, 5, 7–11"
+      ],
+      "evidence": "Brandschutzdienststelle performs the inspection. Operators/owners participate, supply documents on request, and report ordered defect remediation. §11 permits a reasoned authority waiver on application with qualifying expert evidence.",
+      "reviewed_at": "2026-11-23",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "bb_fire_annex",
+      "url": "https://bravors.brandenburg.de/verordnungen/brvschv/3",
+      "title": "BrVSchV Anlage zu §7 Abs.1",
+      "references": [
+        "Anlage Nr.9–12"
+      ],
+      "evidence": "Annex gives five years for large garages and underground/closed medium garages; three years for anchored hotel/restaurant ships; two years for large-airport terminals. Object-specific matching is essential.",
+      "reviewed_at": "2026-11-23",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "bb_tech",
+      "url": "https://bravors.brandenburg.de/verordnungen/bbgsgpruefv",
+      "title": "Brandenburgische Sicherheitstechnische Gebäudeausrüstungs-Prüfverordnung (BbgSGPrüfV), current text",
+      "references": [
+        "§§ 1–3"
+      ],
+      "evidence": "The current text includes conditional Sonderbau coverage plus certain other buildings, seven equipment groups, three-year examinations and commissioning/change triggers. Owners/builders/operators engage Prüfsachverständige and remedy deficiencies.",
+      "reviewed_at": "2026-11-23",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "hb_law",
+      "url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2025_04_11_GBl_Nr%200033_signed.pdf",
+      "title": "Bremisches Hilfeleistungsgesetz, 2025 official publication",
+      "references": [
+        "§12 Abs.1 Nr.6, Abs.4"
+      ],
+      "evidence": "Brandverhütungsschau is a professional fire brigade task. Each Stadtgemeinde can regulate the object scope and time intervals in a local law.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hb_law.pdf",
+      "sha256": "bf10daa87f900856f923d972b8b68c6efe6035228108af04ac8d81f5de67d020",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2025_04_11_GBl_Nr%200033_signed.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hb_bremerhaven",
+      "url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2023_05_12_GBl_Nr_0058_signed.pdf",
+      "title": "Ortsgesetz zur Durchführung von Brandverhütungsschauen in der Stadtgemeinde Bremerhaven (OG BVS BHV), 20.04.2023",
+      "references": [
+        "§§1–3",
+        "Anlage1"
+      ],
+      "evidence": "Local annex differentiates one-, three- and six-year categories. Examples: hospitals and general schools three; vocational schools six; large garages six. §3 allows risk-based adjustment and exceptional inspections.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hb_bremerhaven.pdf",
+      "sha256": "cda3ca3d7047746c56922077dafad6fb6396ad79219e0bc1d70d8393403e1381",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.gesetzblatt.bremen.de/fastmedia/218/2023_05_12_GBl_Nr_0058_signed.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hb_tech",
+      "url": "https://www.transparenz.bremen.de/bremische-verordnung-ueber-die-pruefung-von-sicherheitstechnischen-anlagen-nach-bauordnungsrecht-bremische-anlagenpruefverordnung-bremanlpruefv-vom-7-januar-2016-69466?asl=bremen203_tpgesetz.c.55340.de&template=20_gp_ifg_meta_detail_d",
+      "title": "Bremische Anlagenprüfverordnung (BremAnlPrüfV), 07.01.2016",
+      "references": [
+        "§§1–2"
+      ],
+      "evidence": "Official indexed consolidated text, marked latest available 28.09.2026, specifies three-year recurring examinations and a building-type scope, including sales premises over 2000m² and assembly spaces with defined visitor thresholds. Direct open returned 403.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hb_tech.source.html",
+      "sha256": "8b20dfc540210b99ac79adcc11079b7c5a54a149ab2e4dc86f37db5c611af122",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.transparenz.bremen.de/bremische-verordnung-ueber-die-pruefung-von-sicherheitstechnischen-anlagen-nach-bauordnungsrecht-bremische-anlagenpruefverordnung-bremanlpruefv-vom-7-januar-2016-69466?asl=bremen203_tpgesetz.c.55340.de&template=20_gp_ifg_meta_detail_d",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hb_draft_status",
+      "url": "https://bau.bremen.de/bau/planen-und-bauen/rechtsgrundlagen-3559?font=1",
+      "title": "Bremen building authority: Rechtsgrundlagen and 2026 consultation",
+      "references": [
+        "Entwurf Fortschreibung BremAnlPrüfV-2026"
+      ],
+      "evidence": "Official index says consultation ran 22 July–28 August 2026 and responses are under evaluation. A draft must not be presented as enacted current law.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hb_draft_status.source.html",
+      "sha256": "cf85277f070637c340c0e572d4f13dfa1088ce54d03d8fa02c6406590c01f285",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://bau.bremen.de/bau/planen-und-bauen/rechtsgrundlagen-3559?font=1",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hh_fire",
+      "url": "https://www.buergerschaft-hh.de/parldok/dokument/27938/neuerlass_der_verordnung_zur_durchfuehrung_der_brandverhuetungsschau.pdf",
+      "title": "Hamburg Senate communication 19/4731 with BVSVO text",
+      "references": [
+        "BVSVO §§1–5",
+        "Begründung 2.2"
+      ],
+      "evidence": "The 2009 replacement eliminates former six-year periods. §2 uses three/five-year target intervals by object group and discretion for other hazardous objects; shortened periods possible.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hh_fire.pdf",
+      "sha256": "309fb60b9008312b1e778d393f03afbc04fe52dd0c51771b8ab77161b84f90f6",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.buergerschaft-hh.de/parldok/dokument/27938/neuerlass_der_verordnung_zur_durchfuehrung_der_brandverhuetungsschau.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hh_fire_authority",
+      "url": "https://www.feuerwehr.hamburg/brand-und-gefahrenschutz-821850",
+      "title": "Feuerwehr Hamburg: Brand- und Gefahrenschutz F04",
+      "references": [
+        "F0424 Sachgebiet Brandverhütungsschau"
+      ],
+      "evidence": "Hamburg Fire Brigade identifies F0424 as performing Brandsicherheitsschauen and describes their focus on apparent dangerous conditions and operational preparation.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hh_fire_authority.source.html",
+      "sha256": "74d1a429412c14b3d6a788dbd2483a2920844c0bba687f17f2930b7cf6dcb90a",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html;charset=UTF-8",
+      "final_url": "https://www.feuerwehr.hamburg/brand-und-gefahrenschutz-821850",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hh_tech",
+      "url": "https://www.luewu.de/gvbl/ausgabe-nr-40-vom-25-11-2025-seiten-653-676-groesse-556-kb/",
+      "title": "Official HmbGVBl Nr.40/2025, Article2 Prüfverordnung (PrüfVO) 11.11.2025, pp.665–666",
+      "references": [
+        "PrüfVO §§1–2"
+      ],
+      "evidence": "New ordinance specifies conditional building-type scope, schools limited to safety power, and a transitional rule for older industrial halls. §2(2) requires technical examinations within three years.",
+      "reviewed_at": "2026-11-23",
+      "local_file": "archive/hh_tech.source.html",
+      "sha256": "5fa457beb7af939d7ad9d29d4fcf6a05bc2baf1dcbac507a199b57a9df0b3fde",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.luewu.de/gvbl/ausgabe-nr-40-vom-25-11-2025-seiten-653-676-groesse-556-kb/",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "hh_tech_official_copy",
+      "url": "https://www.hamburg.de/resource/blob/1126074/5aad29794ad62a4042ee4bc44a920345/ppvo-und-pruefvo-gvbl-hh-2025-40-data.pdf",
+      "title": "Hamburg authority-hosted copy of HmbGVBl40/2025",
+      "references": [
+        "Article2 PrüfVO"
+      ],
+      "evidence": "Same published ordinance as hh_tech; PDF extraction partly corrupted, readable official gazette publisher HTML used instead.",
+      "reviewed_at": "2026-11-23",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "be_tech_current",
+      "title": "BetrVO Berlin §2, aktuelle Einzelnorm seit08.04.2017, am23.11.2026 im amtlichen Portal gelesen",
+      "url": "https://gesetze.berlin.de/bsbe/document/jlr-NNLBE00004ECDNN00000000061",
+      "references": [
+        "§2 Abs.1–8"
+      ],
+      "evidence": "Browsergestützter Volltextabgleich: Absatz3 nennt drei Jahre für Absatz2-Prüfungen durch Prüfsachverständige; Absatz5 nennt gesondert Sicherheitsbeleuchtung/Schutzvorhänge durch Sachkundige. Absatz4: wiederkehrende Berichte fünf Jahre aufbewahren.",
+      "verification_method": "rendered_official_current_text",
+      "reviewed_at": "2026-11-23",
+      "download_url": "https://gesetze.berlin.de/jportal/recherche3doc/%C2%A7_2_BauAnlBetrV_BE_jlr-NNLBE00004ECDNN00000000061.pdf?json=%7B%22format%22%3A%22pdf%22%2C%22docPart%22%3A%22S%22%2C%22docId%22%3A%22jlr-NNLBE00004ECDNN00000000061%22%2C%22portalId%22%3A%22bsbe%22%7D&_=%2F%C2%A7_2_BauAnlBetrV_BE_jlr-NNLBE00004ECDNN00000000061.pdf",
+      "local_file": "archive/be_tech_current.source.html",
+      "sha256": "9d395d5448bda0f7060ff114ae0d6e26b96d0a676c1a94be639a7b72fa818443",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/plain;charset=ISO-8859-1",
+      "final_url": "https://gesetze.berlin.de/jportal/recherche3doc/%C2%A7_2_BauAnlBetrV_BE_jlr-NNLBE00004ECDNN00000000061.pdf?json=%7B%22format%22%3A%22pdf%22%2C%22docPart%22%3A%22S%22%2C%22docId%22%3A%22jlr-NNLBE00004ECDNN00000000061%22%2C%22portalId%22%3A%22bsbe%22%7D&_=%2F%C2%A7_2_BauAnlBetrV_BE_jlr-NNLBE00004ECDNN00000000061.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "he-gvsv",
+      "title": "GVSV vom 17.12.2019, GVBl. 2019 S.443",
+      "url": "https://starweb.hessen.de/cache/GVBL/2019/00030.pdf",
+      "type": "official_gazette",
+      "references": [
+        "§§ 1–3, 6–7",
+        "Anlagen 1–2"
+      ],
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "he-tpruefv",
+      "title": "TPrüfV vom 04.12.2020, GVBl. 2020 S.857",
+      "url": "https://starweb.hessen.de/cache/GVBL/2020/00062.pdf",
+      "type": "official_gazette",
+      "references": [
+        "§§ 1–4, 6"
+      ],
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "mv-brandschau",
+      "title": "BrdverhschauVO M-V vom 14.04.2023",
+      "url": "https://www.regierung-mv.de/static/Regierungsportal/Justizministerium/Inhalte/Rechtliches/GVOBI.M-V/GVOBl.%20Nr.%2013%20v.%2028.4.2023.pdf",
+      "type": "official_gazette",
+      "access_note": "Search index returned statutory text; opening old government URL redirected to government homepage.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "mv-objekte",
+      "title": "BrdverhschauVO M-V Anlage 1, kommunale Bereitstellung",
+      "url": "https://ris.nordwestmecklenburg.de/sessionnet/buergerinfo/getfile.php?id=74901&type=do",
+      "type": "official_local_government_copy",
+      "references": [
+        "Anlage 1"
+      ],
+      "local_file": "archive/mv-objekte.pdf",
+      "sha256": "1a819e377017dddcc2b8d4dd83abbcce0caff92a5066fc95e90fa411546b29d6",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://ris.nordwestmecklenburg.de/sessionnet/buergerinfo/getfile.php?id=74901&type=do",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "mv-baupruef",
+      "title": "BauPrüfVO M-V, Bereitstellung durch Anerkennungsbehörde",
+      "url": "https://www.ingenieurkammer-mv.de/ingenieursuche/pruefsachverstaendige/",
+      "document_url": "https://www.ingenieurkammer-mv.de/export/sites/ingenieurkammer-mv/.galleries/verordnungen/verordnung_ueber_bauordnungsrechtliche_pruefungen.pdf",
+      "type": "competent_public_body",
+      "access_note": "Landing page verified; linked full text fetch timed out. Technical interval requires final primary-text verification before hardcoding.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error timed out>"
+    },
+    {
+      "id": "ni-brandschau",
+      "title": "Niedersächsischer Landtag Drs.17/6858, behördliche Erläuterung §27 NBrandSchG",
+      "url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_17_7500/6501-7000/17-6858.pdf",
+      "type": "official_parliamentary_answer",
+      "references": [
+        "Antwort zu Frage 9"
+      ],
+      "local_file": "archive/ni-brandschau.pdf",
+      "sha256": "34473fa16e3d7f2b9a905ac0870085e37376af7307581f687392782fc360c9d3",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.landtag-niedersachsen.de/drucksachen/drucksachen_17_7500/6501-7000/17-6858.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "ni-current-law",
+      "title": "NLBK aktuelle Rechtsgrundlagen Brandschutz",
+      "url": "https://www.nlbk.niedersachsen.de/startseite/brandschutz/rechtsgrundlagen_brandschutz/gesetze_verordnungen_erlasse_zum_brandschutz/downloadbereich-fur-gesetze-verordnungen-erlasse-und-richtlinien-im-land-niedersachsen-86226.html",
+      "document_url": "https://voris.wolterskluwer-online.de/browse/document/14671ebc-480c-3939-bff1-4402ef6bb075",
+      "type": "official_state_portal",
+      "access_note": "Current-law link failed with HTTP402 in browser fetch.",
+      "local_file": "archive/ni-current-law.source.html",
+      "sha256": "2071d4b989b3599c32632ee83100973dfb565846de88585bcf56f93914f6b604",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.nlbk.niedersachsen.de/startseite/brandschutz/rechtsgrundlagen_brandschutz/gesetze_verordnungen_erlasse_zum_brandschutz/downloadbereich-fur-gesetze-verordnungen-erlasse-und-richtlinien-im-land-niedersachsen-86226.html",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "ni-technical",
+      "title": "Landkreis Ammerland: Überwachung technischer Anlagen nach §30 DVO-NBauO",
+      "url": "https://www.ammerland.de/Service/Serviceportal/%C3%9Cberwachung-technischer-Anlagen-nach-30-der-Durchf%C3%BChrungsverordnung-zur-Nieders%C3%A4chsischen-Bauordnung.php?FID=2843.1916.1&ModID=10",
+      "type": "competent_local_authority",
+      "references": [
+        "§30 Abs.1–3 DVO-NBauO"
+      ],
+      "local_file": "archive/ni-technical.source.html",
+      "sha256": "29806b5f58fc8db84656dd23bbd6e2799121d2a49854c75698fab666353d5e57",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://www.ammerland.de/Service/Serviceportal/%C3%9Cberwachung-technischer-Anlagen-nach-30-der-Durchf%C3%BChrungsverordnung-zur-Nieders%C3%A4chsischen-Bauordnung.php?FID=2843.1916.1&ModID=10",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "ni-nbaupruefvo-2026",
+      "title": "NBauPrüfVO vom 12.08.2026, Nds.GVBl.2026 Nr.66",
+      "url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/66/0/gvbl-2026-66.pdf",
+      "type": "official_gazette",
+      "references": [
+        "§23",
+        "§36"
+      ],
+      "local_file": "archive/ni-nbaupruefvo-2026.pdf",
+      "sha256": "733526adb9dfe741307e37b52cbdfd47d3e09eb77f3040439c38bd8fa2a094eb",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/66/0/gvbl-2026-66.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "ni-dvo-amendment-2026",
+      "title": "Verordnung zur Änderung baurechtlicher Vorschriften vom 12.08.2026, Nds.GVBl.2026 Nr.67",
+      "url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/67/0/gvbl-2026-67.pdf",
+      "type": "official_gazette",
+      "references": [
+        "Artikel1"
+      ],
+      "access_note": "Official indexed text confirms only terminology/cross-references in §30 Abs.1 and Abs.4 changed; Dreijahresturnus in Abs.3 unchanged.",
+      "local_file": "archive/ni-dvo-amendment-2026.pdf",
+      "sha256": "0100d067956d9c288058823c5b1db83bd1e369b618c94c07e984cab9bc42be00",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://www.verkuendung-niedersachsen.de/api/ndsgvbl/2026/67/0/gvbl-2026-67.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "nw-bhkg",
+      "title": "BHKG NRW §26",
+      "url": "https://recht.nrw.de/lrgv/gesetz/01072021-gesetz-ueber-den-brandschutz-die-hilfeleistung-und-den-katastrophenschutz-bhkg/",
+      "type": "official_consolidated_law",
+      "references": [
+        "§26 Abs.1–2",
+        "§44"
+      ],
+      "local_file": "archive/nw-bhkg.source.html",
+      "sha256": "3f9bb99454fe542d8d6ea7ad206b6fbc7df3d72d853f9c4d74f59ac4ade0453a",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://recht.nrw.de/lrgv/gesetz/01072021-gesetz-ueber-den-brandschutz-die-hilfeleistung-und-den-katastrophenschutz-bhkg/",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "nw-pruefvo",
+      "title": "PrüfVO NRW, Fassung 26.11.2024",
+      "url": "https://recht.nrw.de/lrgv/rechtsverordnung/26112024-verordnung-ueber-die-pruefung-technischer-anlagen-und-wiederkehrende/",
+      "type": "official_consolidated_law",
+      "references": [
+        "§§1–2",
+        "§10"
+      ],
+      "local_file": "archive/nw-pruefvo.source.html",
+      "sha256": "8cc439d068cb9f4a9e48ddd51defd89b52f7c4f87a98295c7b90a6eb8e9f9890",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://recht.nrw.de/lrgv/rechtsverordnung/26112024-verordnung-ueber-die-pruefung-technischer-anlagen-und-wiederkehrende/",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "rp-brandschau",
+      "title": "Kreis Bernkastel-Wittlich: Gefahrenverhütungsschau",
+      "url": "https://www.bernkastel-wittlich.de/buergerservice/leistungen/RLP%3Aentry%3A9848827%3AANLR-VLR/gefahrenverhuetungsschau-gvs/",
+      "type": "competent_local_authority",
+      "references": [
+        "GVSLVO §5"
+      ],
+      "local_file": "archive/rp-brandschau.source.html",
+      "sha256": "d0a42eb50b3c668c5d70723809593bd4e1b691a478354920fbdbbc6bf87f0b91",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html;charset=UTF-8",
+      "final_url": "https://www.bernkastel-wittlich.de/buergerservice/leistungen/RLP%3Aentry%3A9848827%3AANLR-VLR/gefahrenverhuetungsschau-gvs/",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "rp-lbkg",
+      "title": "LBKG amtlicher Text bei LFKA Rheinland-Pfalz",
+      "url": "https://lfka.rlp.de/fileadmin/lfka/Inhaltsdateien/Brand-KatSchG_RP.pdf",
+      "type": "official_state_copy",
+      "references": [
+        "§32"
+      ],
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "rp-anlpruefvo",
+      "title": "AnlPrüfVO vom 13.07.2022, GVBl.2022 S.260",
+      "url": "https://www.juris.de/jportal/docs/anlage_rfd/ad/rp/pdf/VerkBl/GVBl/rp_gvbl_2022S251B285g_H19.pdf",
+      "type": "official_gazette",
+      "references": [
+        "§§1–2",
+        "Anlage"
+      ],
+      "access_note": "Original 2022 promulgation; subsequent scope changes require consolidated-text check.",
+      "download_status": "failed",
+      "download_error": "HTTPError: HTTP Error 404: "
+    },
+    {
+      "id": "rp-technical-authority",
+      "title": "Ministerium der Finanzen: Informationen über Prüfsachverständige technischer Anlagen",
+      "url": "https://fm.rlp.de/fileadmin/04/Themen/Baurecht_und_Bautechnik/Pruefingenieure__Sachverstaendige_und_PUEZ-Stellen/PSV_technische_Anlagen/Info_PSV_technische_Anlagen_Stand_17.08.22.pdf",
+      "type": "official_state_guidance",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "sl-sbkg",
+      "title": "SBKG Saarland, amtlicher Download",
+      "url": "https://www.saarland.de/mibs/DE/institution/landesfeuerwehrschule/service/downloads/101_Gesetz_SBKG_2023.pdf?__blob=publicationFile&v=4",
+      "references": [
+        "§ 35"
+      ],
+      "verification": "Amtlicher Suchindex-Auszug bestätigt regelmäßige Gefahrenverhütungsschau; Volltextabruf 403.",
+      "download_status": "failed",
+      "download_error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sl-gvs",
+      "title": "Gefahrenverhütungsschau-Verordnung Saarland",
+      "url": "https://recht.saarland.de/bssl/document/jlr-NNLSL0000A335",
+      "references": [
+        "§§ 2, 3, 5, 6"
+      ],
+      "verification": "Aktuelle Gesamtausgabe im amtlichen Browserportal am23.11.2026 vollständig gelesen; zuletzt geändert12.11.2015. §§2,3,5,6 bestätigt.",
+      "local_file": "archive/sl-gvs.source.html",
+      "sha256": "34ffe4c34925ef8659fcffafdf378e2cf0a54666a9d92bcd12c37514121b1720",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://recht.saarland.de/bssl/document/jlr-BrandschauVSL2009rahmen",
+      "download_status": "downloaded",
+      "download_url": "https://recht.saarland.de/jportal/recherche3doc/BrandschauV_SL_2009.pdf?json=%7B%22format%22%3A%22pdf%22%2C%22docPart%22%3A%22X%22%2C%22docId%22%3A%22jlr-NNLSL0000A335%22%2C%22portalId%22%3A%22bssl%22%7D&_=%2FBrandschauV_SL_2009.pdf"
+    },
+    {
+      "id": "sl-tech",
+      "title": "Technische Prüfverordnung Saarland, amtlicher Volltext",
+      "url": "https://www.saarland.de/SharedDocs/Downloads/DE/mibs/tp_bauen_und_wohnen/ba_bt_gesetze/verfahren_pruefung/Technische_Pr%C3%BCfVO.pdf?__blob=publicationFile&v=1",
+      "references": [
+        "§ 1",
+        "§ 2 Abs. 1 bis 5"
+      ],
+      "verification": "Amtlichen PDF-Volltext gelesen; bereitgestellter Stand 2015.",
+      "download_status": "failed",
+      "download_error": "HTTPError: HTTP Error 403: Forbidden"
+    },
+    {
+      "id": "sn-brkg",
+      "title": "SächsBRKG, aktuelle REVOSax-Fassung",
+      "url": "https://revosax.sachsen.de/vorschrift/4911",
+      "references": [
+        "§ 22"
+      ],
+      "verification": "Amtlicher aktueller Volltext/Suchindex.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "id": "sn-gvs-recommendation",
+      "title": "SMI-Empfehlungen zur Durchführung der Brandverhütungsschau vom 29. April 2016",
+      "url": "https://www.bevoelkerungsschutz.sachsen.de/download/Empfehlung_Brandverhuetungsschau.pdf",
+      "references": [
+        "Nummer 4",
+        "Anlage 1"
+      ],
+      "verification": "Amtlicher PDF-Link und amtliche FAQ bestätigen Empfehlung 2016; Fristentabelle zusätzlich in Textspiegel lesbar. Empfehlungen sind keine pauschale gesetzliche Frist.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "id": "sn-tech",
+      "title": "Sächsische Technische Prüfverordnung, aktuelle REVOSax-Fassung",
+      "url": "https://www.recht.sachsen.de/vorschrift/4130-Saechsische-Technische-Pruefverordnung",
+      "references": [
+        "§ 1",
+        "§ 2 Abs. 1, 2, 4, 6 bis 8"
+      ],
+      "verification": "Amtlichen Volltext gelesen, gültig seit 11.11.2014; Portalstand 10.11.2026.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1010)>"
+    },
+    {
+      "id": "st-gvs",
+      "title": "Verordnung über die Brandsicherheitsschau, amtlicher IBK-Download",
+      "url": "https://ibk-heyrothsberge.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/IDF/IBK/Dokumente/Service/Downloads_Rechtsvorschriften/BS_Verordnungen/brandsicherheitsschau_ver.pdf",
+      "references": [
+        "§ 1",
+        "§ 3",
+        "§ 4",
+        "§ 5",
+        "Anlage"
+      ],
+      "verification": "Amtlichen Volltext gelesen; bereitgestellte Verordnung vom 23.08.2004.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "st-tech",
+      "title": "TAnlVO Sachsen-Anhalt, Landesrecht",
+      "url": "https://landesrecht.sachsen-anhalt.de/bsst/document/jlr-TechAnlVSTrahmen",
+      "references": [
+        "§§ 1, 2"
+      ],
+      "verification": "Amtliches Portal liefert nur JavaScript-Hinweis.",
+      "local_file": "archive/st-tech.source.html",
+      "sha256": "05e3bedde0a1366ab3815b379d1f7fc1638929758a938ef8fda7b2e5d9265d91",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://landesrecht.sachsen-anhalt.de/bsst/document/jlr-TechAnlVSTrahmen",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "st-tech-application",
+      "title": "LVwA-Genehmigungsbescheid mit TAnlVO-Prüfauflagen",
+      "url": "https://lvwa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/LVWA/LVwA/Dokumente/3_wirtschaft_kultur_verbrschutz_bau/309/4_landwirtschaftumwelt/402/bekanntmachungen/2020_10/1_1.pdf",
+      "references": [
+        "Nebenbestimmungen 3.12 und 3.13, Seite 9"
+      ],
+      "verification": "Primärquelle einer behördlichen Einzelfallentscheidung bestätigt 3 Jahre/Blitzschutz 5 Jahre, ersetzt aber keinen vollständigen aktuellen Normabgleich.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "sh-gvs-service",
+      "title": "Kiel: Brandverhütungsschau durchführen",
+      "url": "https://www.kiel.de/de/politik_verwaltung/service/_leistung.php?id=223473156",
+      "references": [
+        "§ 23 Abs. 1 BrSchG",
+        "§§ 1 und 4 BVSVO"
+      ],
+      "verification": "Amtliche aktuelle Leistungsbeschreibung gelesen; keine zahlenmäßige Frist angegeben.",
+      "local_file": "archive/sh-gvs-service.source.html",
+      "sha256": "5f3ccdcd75e279ebedf52d804b3c8216235d800674834934ec2179abc74c8013",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=UTF-8",
+      "final_url": "https://www.kiel.de/de/politik_verwaltung/service/_leistung.php?id=223473156",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "sh-building-law",
+      "title": "Schleswig-Holstein: Bauordnungsrecht",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/planen-bauen-wohnen/bauen/Bauordnungsrecht",
+      "references": [
+        "Verordnungen: PrüfVO"
+      ],
+      "verification": "Amtliche Linkübersicht, Stand 05.03.2026. Verlinkter juris-Volltext nicht abrufbar.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "sh-tech",
+      "title": "PrüfVO Schleswig-Holstein, amtlicher Permalink",
+      "url": "https://www.gesetze-rechtsprechung.sh.juris.de/perma?j=BauPr%C3%BCfV_SH",
+      "references": [
+        "§§ 1, 2"
+      ],
+      "verification": "Volltextabruf Timeout. Neufassung 13.12.2023/GVOBl. 2024 S.29 als Kandidat; nicht die abgelöste Fassung 2021 verwenden.",
+      "local_file": "archive/sh-tech.source.html",
+      "sha256": "e486d95ccad282595080ec099eb33565150a02cbc83bd72d7b5b351a500ff5bf",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://www.gesetze-rechtsprechung.sh.juris.de/bssh/?docId=jlr-NNLSH00002D1B&query=JURISLINK%3A%22BauPr%C3%BCfV+SH%22",
+      "download_status": "downloaded_redirected_verify"
+    },
+    {
+      "id": "sh-gmsh-2026",
+      "title": "Landesverordnung zur Übertragung der Durchführung von Brandverhütungsschauen auf die GMSH",
+      "url": "https://verkuendungsportal.schleswig-holstein.de/home/gvobl/veroeffentlichungen/2026/2026_11/2026-98_november10",
+      "references": [
+        "GVOBl. Schl.-H. 2026/98 vom 10.11.2026"
+      ],
+      "verification": "Amtliche Verkündungsseite bestätigt aktuelle Zuständigkeitsänderung; Sonderfall GMSH separat prüfen.",
+      "download_status": "failed",
+      "download_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1010)>"
+    },
+    {
+      "id": "th-gvs",
+      "title": "Thüringer Verordnung über die Gefahrenverhütungsschau",
+      "url": "https://landesrecht.thueringen.de/bsth/document/jlr-GefVerhSchauVTHrahmen",
+      "references": [
+        "§§ 1 bis 3"
+      ],
+      "verification": "Amtlicher Link durch TLFKS bestätigt; Portal-Volltext nur JavaScript-Hinweis.",
+      "local_file": "archive/th-gvs.source.html",
+      "sha256": "c83b1c5f73126ebcb26e53c53f7dac68436aedb485f4a984e3e154c1700a7265",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html",
+      "final_url": "https://landesrecht.thueringen.de/bsth/document/jlr-GefVerhSchauVTHrahmen",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "th-tlfks",
+      "title": "TLFKS: Gesetze und Verordnungen",
+      "url": "https://tlfks.de/infothek/downloads/gesetze-und-verordnungen",
+      "references": [
+        "ThürBKG 2024",
+        "GefVerhSchauV TH"
+      ],
+      "verification": "Amtliche Übersicht gelesen: neues ThürBKG seit 01.01.2025; alte Gesetzesparagrafen nicht ungeprüft übernehmen.",
+      "local_file": "archive/th-tlfks.source.html",
+      "sha256": "73ecdc7d75f2be793c7651501cc18afb0df13d3b6c9d6f7d7977042a97280d5f",
+      "downloaded_at": "2026-11-23",
+      "content_type": "text/html; charset=utf-8",
+      "final_url": "https://tlfks.de/infothek/downloads/gesetze-und-verordnungen",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "th-tech-original",
+      "title": "ThürTechPrüfVO, amtliche Erstverkündung GVBl. 2004 Nr.12",
+      "url": "https://parldok.thueringer-landtag.de/ParlDok/dokument/23047/gesetz-und-verordnungsblatt-nr-12-2004.pdf",
+      "references": [
+        "Seiten 585–586",
+        "§§ 1, 2"
+      ],
+      "verification": "Amtliche Erstverkündung gelesen; aktuelle konsolidierte Fassung separat abgleichen.",
+      "local_file": "archive/th-tech-original.pdf",
+      "sha256": "9776f96117c643a2e20bd2fd5bffefc8d9693e1d87ced5dcd6ca72faeed4ceef",
+      "downloaded_at": "2026-11-23",
+      "content_type": "application/pdf",
+      "final_url": "https://parldok.thueringer-landtag.de/ParlDok/dokument/23047/gesetz-und-verordnungsblatt-nr-12-2004.pdf",
+      "download_status": "downloaded"
+    },
+    {
+      "id": "DE-BETRSICHV",
+      "title": "Betriebssicherheitsverordnung",
+      "jurisdiction": "DE",
+      "url": "https://www.gesetze-im-internet.de/betrsichv_2015/anhang_2.html",
+      "download_url": "https://www.gesetze-im-internet.de/betrsichv_2015/BetrSichV.pdf",
+      "local_file": "bund/BetrSichV.pdf",
+      "references": [
+        "Anhang 2 Abschnitt 2 Nummern 2, 4.1, 4.3"
+      ],
+      "download_status": "downloaded",
+      "sha256": "fc2c7d0d907091c3ee804b487042b7ae0bd97dd2d2a3e6d0c633383008e87d03"
+    },
+    {
+      "id": "NW-PRUEFVO",
+      "title": "PrüfVO NRW",
+      "jurisdiction": "NW",
+      "url": "https://recht.nrw.de/lrgv/rechtsverordnung/26112024-verordnung-ueber-die-pruefung-technischer-anlagen-und-wiederkehrende/",
+      "local_file": "nrw/pruefvo-nrw.source.html",
+      "references": [
+        "§ 1",
+        "§ 2"
+      ],
+      "download_status": "downloaded",
+      "sha256": "8cc439d068cb9f4a9e48ddd51defd89b52f7c4f87a98295c7b90a6eb8e9f9890",
+      "local_pdf": "nrw/pruefvo-nrw.source.pdf",
+      "pdf_url": "https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2009/12/10/6e800c/2024-11-26-verordnung-ueber-die-pruefung-technisch.pdf",
+      "pdf_sha256": "4f8fcf0ed295722cfbce0a2d267692059720681cf12a234a7078c6c577d42aff"
+    },
+    {
+      "id": "NW-BHKG",
+      "title": "BHKG NRW",
+      "jurisdiction": "NW",
+      "url": "https://recht.nrw.de/lrgv/gesetz/01072021-gesetz-ueber-den-brandschutz-die-hilfeleistung-und-den-katastrophenschutz-bhkg/",
+      "local_file": "nrw/bhkg-nrw.source.html",
+      "references": [
+        "§ 26"
+      ],
+      "download_status": "downloaded",
+      "sha256": "3f9bb99454fe542d8d6ea7ad206b6fbc7df3d72d853f9c4d74f59ac4ade0453a",
+      "local_pdf": "nrw/bhkg-nrw.source.pdf",
+      "pdf_url": "https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2016/01/04/7b97cb/2021-07-01-gesetz-ueber-den-brandschutz-die-hilfel.pdf",
+      "pdf_sha256": "e8763fb9dedf3d2fd38c359e2ebd22f8d7674900240ab8beb694001dc59e0aac"
+    },
+    {
+      "id": "NW-SBAUVO",
+      "title": "Sonderbauverordnung NRW",
+      "jurisdiction": "NW",
+      "url": "https://recht.nrw.de/lrgv/rechtsverordnung/15112019-verordnung-ueber-bau-und-betrieb-von-sonderbauten/",
+      "local_file": "nrw/sbauvo-nrw.source.html",
+      "references": [
+        "§ 122 Abs. 1"
+      ],
+      "download_status": "downloaded",
+      "sha256": "7f2e547c9058fcdb7fd4afb4b1b835e7e18b27f35ccd97379c02b56d47ae8f7e",
+      "local_pdf": "nrw/sbauvo-nrw.source.pdf",
+      "pdf_url": "https://recht.nrw.de/system/files/pdf/state-law-and-regulations/2017/01/04/d89d78/2019-11-15-verordnung-ueber-bau-und-betrieb-von-so.pdf",
+      "pdf_sha256": "5925cbe2ac6b7bd220eba7b0cc1385ac4e3bc34f037d8d1f6fe031a9db6997f1"
+    },
+    {
+      "id": "DE-BETRSICHV-3",
+      "title": "BetrSichV §3",
+      "url": "https://www.gesetze-im-internet.de/betrsichv_2015/__3.html",
+      "references": [
+        "Abs.1,3,6,8"
+      ],
+      "local_file": "archive/de-betrsichv-3.source.html",
+      "sha256": "567a4f22d59a2db98040802a3722fecff0614db50fda627e97e9fcd76b7e1ee2",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    },
+    {
+      "id": "DE-BETRSICHV-14",
+      "title": "BetrSichV §14",
+      "url": "https://www.gesetze-im-internet.de/betrsichv_2015/__14.html",
+      "references": [
+        "Abs.1–3,7–8"
+      ],
+      "local_file": "archive/de-betrsichv-14.source.html",
+      "sha256": "8d2b75defa62fad3b3f20a1bb4705186e321c5931da87db1ec25c1676a89b5ad",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    },
+    {
+      "id": "DE-TRBS-1201",
+      "title": "TRBS1201, BAuA",
+      "url": "https://www.baua.de/DE/Angebote/Regelwerk/TRBS/pdf/TRBS-1201.pdf?__blob=publicationFile",
+      "references": [
+        "Festlegung von Prüffristen"
+      ],
+      "download_status": "not_available_local"
+    },
+    {
+      "id": "DE-DGUV-3",
+      "title": "DGUV Vorschrift3, offizielle Bereitstellung VBG",
+      "url": "https://cdn.vbg.de/media/4d4d9675222842eb908cfe7c27afad8b/dld%3Aattachment/DGUV_Vorschrift_3_Elektrische_Anlagen_und_Betriebsmittel.pdf",
+      "references": [
+        "§5"
+      ],
+      "local_file": "archive/de-dguv-3.pdf",
+      "sha256": "0572f8c33dcc7875d94eab8a947f7b678de4be6834f2ba322aab4ce15e1b80c3",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    },
+    {
+      "id": "DE-TRINKWV-31",
+      "title": "TrinkwV §31",
+      "url": "https://www.gesetze-im-internet.de/trinkwv_2023/__31.html",
+      "references": [
+        "Abs.1–4"
+      ],
+      "local_file": "archive/de-trinkwv-31.source.html",
+      "sha256": "0476d95219355056ed6e3cc97509c379b7a7f770781dfb6674f2798cab7c4137",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    },
+    {
+      "id": "DE-ASR-A1-7",
+      "title": "ASR A1.7 Türen und Tore, BAuA",
+      "url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-A1-7.pdf?__blob=publicationFile",
+      "references": [
+        "10.2"
+      ],
+      "download_status": "not_available_local"
+    },
+    {
+      "id": "DE-ASR-A2-2",
+      "title": "ASR A2.2 Maßnahmen gegen Brände, BAuA",
+      "url": "https://www.baua.de/DE/Angebote/Regelwerk/ASR/pdf/ASR-A2-2.pdf?__blob=publicationFile",
+      "references": [
+        "Wartung von Feuerlöschern"
+      ],
+      "download_status": "not_available_local"
+    },
+    {
+      "id": "DE-ENERGY-60",
+      "title": "Gebäudeenergierecht §60, amtlicher Abrufpfad /ge g/",
+      "url": "https://www.gesetze-im-internet.de/geg/__60.html",
+      "references": [
+        "§60 Abs.1–2"
+      ],
+      "verification": "Inhalt der Wartungsgrundregel recherchiert; aktuelle Gesetzesbezeichnung und historische Anwendungsfassung vor produktivem Einsatz prüfen.",
+      "local_file": "archive/de-energy-60.source.html",
+      "sha256": "04b2890079e7815dd3cb879d1dd8fe9fd6f324e2257d2f0152b5e5d3796f3dbb",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    },
+    {
+      "id": "DE-BGB-823",
+      "title": "BGB §823",
+      "url": "https://www.gesetze-im-internet.de/bgb/__823.html",
+      "references": [
+        "Abs.1–2"
+      ],
+      "local_file": "archive/de-bgb-823.source.html",
+      "sha256": "97bbb1ca41d4ab4a21d53166939a0bb04662f346d37e4238861a8fce522568a5",
+      "download_status": "downloaded",
+      "downloaded_at": "2026-11-23"
+    }
+  ]
+}

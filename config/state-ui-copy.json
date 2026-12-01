@@ -1,0 +1,134 @@
+{
+  "version": "2026-11-23.2",
+  "purpose": "Kurze deutsche Darstellung der recherchierten Ländergrundlagen. Der Backend-Fachkontext enthält zusätzlich Geltungsbereiche, Quellen und Restfragen.",
+  "states": {
+    "BW": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Erfasste Nutzungen und vergleichbar gefährdete Objekte nach VwV-Brandverhütungsschau prüfen.",
+      "fire_interval": "Bei Anwendbarkeit höchstens 5 Jahre; kürzere Abstände möglich.",
+      "authority": "Untere Baurechtsbehörde; gegebenenfalls beauftragte Sachverständige.",
+      "operator": "Anwendbare Anlagenprüfungen veranlassen, Unterlagen vorlegen und angeordnete Mängelbeseitigung organisieren.",
+      "technical_interval": "Je erfasster Nutzung nach GaVO, VStättVO oder VkVO; Fristen und Prüfpersonen anlagenbezogen abgleichen."
+    },
+    "BY": {
+      "fire_name": "Feuerbeschau",
+      "scope": "Sonderbauten sowie weitere Objekte mit konkreten Anhaltspunkten für erhebliche Gefahren nach FBV prüfen.",
+      "fire_interval": "Keine allgemeine landesweite Jahresfrist; Gemeinde entscheidet nach pflichtgemäßem Ermessen.",
+      "authority": "Gemeinde; für gemeindefreie Gebiete Landratsamt.",
+      "operator": "Geforderte Sicherheitsanlagen prüfen lassen und Bescheinigungen aufbewahren; behördliche Maßnahmen beachten.",
+      "technical_interval": "Bei Anwendbarkeit der SPrüfV: wiederkehrend innerhalb von 3 Jahren."
+    },
+    "BE": {
+      "fire_name": "Brandsicherheitsschau",
+      "scope": "Die in §5 BetrVO genannten Gebäudekategorien und eine gegebenenfalls konkrete Gefahr prüfen.",
+      "fire_interval": "Für erfasste Kategorien: mindestens einmal innerhalb von 5 Jahren.",
+      "authority": "Bauaufsichtsbehörde; gegebenenfalls Beteiligung der Berliner Feuerwehr.",
+      "operator": "Anwendbare Prüfungen veranlassen, erforderliche Unterlagen bereithalten und wiederkehrende Berichte mindestens 5 Jahre aufbewahren.",
+      "technical_interval": "BetrVO §2: 3 Jahre bei Anwendbarkeit; Sicherheitsbeleuchtung durch Sachkundige gesondert behandeln."
+    },
+    "BB": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Objektkategorie nach BrVSchV und Anlage bestimmen; keine pauschale Regel für jede Gewerbefläche.",
+      "fire_interval": "Objektabhängige Fristen nach Anlage; unter anderem 2, 3 oder 5 Jahre. Kategorie zuerst bestimmen.",
+      "authority": "Zuständige Brandschutzdienststelle.",
+      "operator": "Schau ermöglichen, verlangte Unterlagen bereitstellen und angeordnete Mängelbeseitigung mitteilen.",
+      "technical_interval": "Bei Anwendbarkeit der BbgSGPrüfV: innerhalb von 3 Jahren."
+    },
+    "HB": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Zunächst Stadtgemeinde Bremen oder Bremerhaven und das jeweils geltende Ortsrecht bestimmen.",
+      "fire_interval": "Keine einheitliche Landesfrist. Bremerhaven: objektabhängig 1, 3 oder 6 Jahre; Bremen gesondert klären.",
+      "authority": "Berufsfeuerwehr der jeweiligen Stadtgemeinde.",
+      "operator": "Anwendbare Anlagenprüfungen und Mitwirkungspflichten nach Landes- und örtlichem Recht klären.",
+      "technical_interval": "Aktuellen Anwendungsbereich der BremAnlPrüfV bestätigen; Entwurf2026 nicht als geltendes Recht verwenden."
+    },
+    "HH": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Aktuellen Objektkatalog der BVSVO und objektspezifische Gefährdung abgleichen.",
+      "fire_interval": "Je Objektgruppe regelmäßig 3 oder 5 Jahre; aktuelle Kategorie und mögliche Verkürzung prüfen.",
+      "authority": "Feuerwehr Hamburg, zuständiges Sachgebiet Brandverhütungsschau.",
+      "operator": "Anwendbare Prüfungen veranlassen, Prüfsachverständige beauftragen und notwendige Unterlagen bereitstellen.",
+      "technical_interval": "Bei Anwendbarkeit der PrüfVO2025: innerhalb von 3 Jahren; Übergänge und Ausnahmen beachten."
+    },
+    "HE": {
+      "fire_name": "Gefahrenverhütungsschau",
+      "scope": "Objektliste nach GVSV beachten; Nutzung und Gefährdung statt pauschaler Gewerbeflächengrenze prüfen.",
+      "fire_interval": "Soll alle 5 Jahre stattfinden; zusätzliche anlassbezogene Schauen möglich.",
+      "authority": "Je Kommune Leitung der Berufsfeuerwehr, Stadtbrandinspektion oder Kreisbrandinspektion.",
+      "operator": "Prüf- und Wartungsberichte zugänglich machen, anwendbare Anlagenprüfungen veranlassen und Mängel bearbeiten.",
+      "technical_interval": "Bei Anwendbarkeit der TPrüfV: regelmäßig 3 Jahre; behördliche Abweichungen beachten. GVSV vor2027 erneut prüfen."
+    },
+    "MV": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Aktuellen Objektkatalog der Verordnung2023 einschließlich Garagentyp und Nutzung abgleichen.",
+      "fire_interval": "Nach Objektgruppe höchstens 3 oder 5 Jahre; zusätzliche oder kürzere Schauen möglich.",
+      "authority": "Zuständige Brandschutzdienststelle beziehungsweise Berufsfeuerwehr; örtliche Zuordnung prüfen.",
+      "operator": "Erforderliche Prüfungen, Unterlagen und konkrete behördliche Anforderungen objektbezogen klären.",
+      "technical_interval": "Aktuelle BauPrüfVO M-V und die erfassten Anlagenarten vor einer konkreten Fristaussage bestätigen."
+    },
+    "NI": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Erhöhte Brandgefahr oder mögliche erhebliche Personen-, Umwelt- oder Sachwertgefährdung prüfen.",
+      "fire_interval": "Regelmäßige Zeitabstände werden örtlich festgelegt; keine pauschale landesweite Sechsjahresfrist.",
+      "authority": "Landkreis beziehungsweise zuständige Beschäftigte einer Gemeinde mit Berufsfeuerwehr.",
+      "operator": "Anwendbare Prüfungen veranlassen, Unterlagen bereithalten und örtliche Anforderungen beachten.",
+      "technical_interval": "DVO-NBauO §30: bei Anwendbarkeit höchstens 3 Jahre; neue Prüfpersonenregelung2026 beachten."
+    },
+    "NW": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Erhöhte Brand-/Explosionsgefährdung oder mögliche Gefährdung vieler Menschen beziehungsweise bedeutender Sachwerte prüfen.",
+      "fire_interval": "Nach Gefährdungsgrad, bei Relevanz längstens 6 Jahre.",
+      "authority": "Gemeinde / zuständige Brandschutzstelle.",
+      "operator": "Anwendbare Prüfungen veranlassen, Unterlagen bereithalten und Mängelbeseitigung organisieren.",
+      "technical_interval": "PrüfVO NRW: bei Anwendbarkeit höchstens 3 Jahre für Nr.1–8 beziehungsweise 6 Jahre für Nr.9–11."
+    },
+    "RP": {
+      "fire_name": "Gefahrenverhütungsschau",
+      "scope": "Objektkatalog der GVSLVO und konkrete Gefährdung mit der zuständigen Stelle abgleichen.",
+      "fire_interval": "In der Regel alle 5 Jahre; kürzere Abstände bei öffentlichem Interesse möglich.",
+      "authority": "Kreisverwaltung beziehungsweise Stadtverwaltung einer kreisfreien Stadt als Brandschutzdienststelle.",
+      "operator": "Schau ermöglichen und anwendbare Anlagenprüfungen durch qualifizierte Prüfpersonen veranlassen.",
+      "technical_interval": "Anlagenabhängige Fristen aus aktueller AnlPrüfVO und Anlage; Änderungen vor konkreter Zuordnung bestätigen."
+    },
+    "SL": {
+      "fire_name": "Gefahrenverhütungsschau",
+      "scope": "Besonders brandgefährdete oder brandempfindliche Objekte und den Objektkatalog der Verordnung prüfen.",
+      "fire_interval": "In der Regel 5 Jahre; Krankenhäuser und Versammlungsstätten 3 Jahre. Objektbezogene Anpassung und Verlängerungsverbote beachten.",
+      "authority": "Gemeinde / zuständige Gefahrenverhütungsschau-Kommission.",
+      "operator": "Schau ermöglichen, erforderliche Unterlagen bereitstellen und konkrete Mängelanforderungen bearbeiten.",
+      "technical_interval": "Bei Anwendbarkeit der TPrüfVO: innerhalb von 3 Jahren; aktuelle Fassung und Anlagenart prüfen."
+    },
+    "SN": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Erhöhte Brand-/Explosionsgefährdung, Gefahr für zahlreiche Personen oder Kulturgut prüfen.",
+      "fire_interval": "Regelmäßige Schau; Empfehlung differenziert nach Objektart überwiegend 3 oder 5 Jahre. Örtliche Festlegung beachten.",
+      "authority": "Gemeinde / örtliche Brandschutzbehörde.",
+      "operator": "Zutritt und Unterlagen ermöglichen; anwendbare Anlagenprüfungen und Mängelbeseitigung organisieren.",
+      "technical_interval": "Bei Anwendbarkeit der SächsTechPrüfVO: wiederkehrend alle 3 Jahre."
+    },
+    "ST": {
+      "fire_name": "Brandsicherheitsschau",
+      "scope": "Gefährdungskriterien und die Beispiele der BrSiVO mit der konkreten Nutzung abgleichen.",
+      "fire_interval": "Bei Anwendbarkeit höchstens 5 Jahre; bei besonderer Gefährdung kürzer.",
+      "authority": "Zuständige Brandschutzbehörde mit qualifizierten Brandschutzprüferinnen und -prüfern.",
+      "operator": "Schau ermöglichen, verantwortliche Person beteiligen, Unterlagen vorlegen und Mängelfristen beachten.",
+      "technical_interval": "Aktuellen TAnlVO-Anlagenkatalog, Prüfpersonen und besondere Fristen vor Zuordnung bestätigen."
+    },
+    "SH": {
+      "fire_name": "Brandverhütungsschau",
+      "scope": "Besonders brand-/explosionsgefährdete Anlagen oder mögliche Gefährdung zahlreicher Personen prüfen; Ausnahmen beachten.",
+      "fire_interval": "Örtliche Stelle bestätigt Frist und Ausnahmen; keine ungeprüfte Übertragung auf jedes Gebäude.",
+      "authority": "Kreis oder kreisfreie Stadt; besondere GMSH-Zuständigkeit für erfasste Landesobjekte beachten.",
+      "operator": "Teilnahme ermöglichen und konkrete Unterlagen-, Mängel- und Nachschauanforderungen beachten.",
+      "technical_interval": "Aktuellen Geltungsbereich und Fristen der PrüfVO-Neufassung vor konkreter Aussage bestätigen."
+    },
+    "TH": {
+      "fire_name": "Gefahrenverhütungsschau",
+      "scope": "Gefährdungsabhängige Objekte, Ausnahmen und aktuelle Zuständigkeit nach ThürBKG prüfen.",
+      "fire_interval": "Zuständige Behörde bestimmt die Abstände; aktuelle Verordnung und örtliche Festlegung bestätigen.",
+      "authority": "Zuständige Behörde beziehungsweise feuerwehrtechnische Bedienstete nach aktueller Landesgrundlage.",
+      "operator": "Behördliche Schau ermöglichen und anwendbare Prüfungen sowie konkrete Anordnungen beachten.",
+      "technical_interval": "Aktuelle ThürTechPrüfVO samt Anlagenkatalog und Anwendungsfassung bestätigen."
+    }
+  }
+}

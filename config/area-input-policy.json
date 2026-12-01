@@ -1,0 +1,19 @@
+{
+  "version": "2026-11-23.1",
+  "fields": ["garage", "commercial"],
+  "presence_default": false,
+  "absent": {"area_m2": 0, "size_category": null, "interpretation": "not_present", "ignore_hidden_size_input": true},
+  "present_without_size": {"area_m2": null, "size_category": null, "interpretation": "unknown"},
+  "accepted_input": ["positive m²-Zahl mit optionaler Einheit", "klein / mittel / groß", "weitere Beschreibungen"],
+  "number_examples": ["250", "250 m²", "1.200", "1.200,5 qm", "ca. 650"],
+  "qualitative_aliases": {
+    "small": ["klein", "kleine", "kleiner", "kleines", "kompakt", "winzig"],
+    "medium": ["mittel", "mittelgroß", "mittelgroße", "mittelgroßer", "mittelgroßes", "durchschnittlich"],
+    "large": ["groß", "große", "großer", "großes", "riesig", "riesige", "riesiger", "riesiges", "weitläufig"]
+  },
+  "ambiguous_text": "Originalangabe behalten; vom KI-Schritt qualitativ einordnen lassen oder als unklar markieren. Keine exakten m² erfinden.",
+  "qualitative_area_m2": null,
+  "threshold_policy": "Flächenschwellen nur mit tatsächlicher numerischer Nutzerangabe bewerten. Eine qualitative Angabe wie groß beweist weder eine gesetzliche Großgarage noch das Überschreiten einer m²-Grenze.",
+  "storage_fields_per_area": ["present", "raw", "area_m2", "size_category", "interpretation"],
+  "implementation_status": "Interaktive Vorschau umgesetzt; für die spätere serverseitige Validierung identisch übernehmen."
+}

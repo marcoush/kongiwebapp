@@ -1,0 +1,37 @@
+{
+  "version": "2026-11-23.1",
+  "rules": [
+    {
+      "id": "USER-FIRE-PREVENTION-400-200-6",
+      "enabled": false,
+      "verification": "investigated_not_supported_as_general_rule",
+      "origin": "Nutzervorschlag vom 23.11.2026",
+      "claimed_jurisdiction": null,
+      "any": [
+        {
+          "field": "garage_area_m2",
+          "operator": ">",
+          "value": 400
+        },
+        {
+          "field": "commercial_area_m2",
+          "operator": ">",
+          "value": 200
+        },
+        {
+          "field": "special_building",
+          "operator": "==",
+          "value": true
+        }
+      ],
+      "claimed_interval_years": 6,
+      "reason_disabled": "Die Recherche aller16Länder stützt die Kombination nicht als allgemeine Regel. Länder unterscheiden Objektkataloge, Fristarten, Gemeinden und Schauarten; etwa Hessen5Jahre Soll, NRW höchstens6Jahre nach Gefährdungsgrad, Saarland regelmäßig5Jahre bzw3Jahre für Krankenhäuser/Versammlungsstätten. Flächenschwellen und Sonderbaustatus sind getrennt zu prüfen.",
+      "activation_requires": [
+        "Bundesland und gegebenenfalls Kommune festlegen",
+        "Amtliche Quelle und konkrete Fundstelle dokumentieren",
+        "Anwendungsbereich und Frist fachlich prüfen"
+      ],
+      "prompt_use": "Nicht in den aktiven Regelkontext aufnehmen. Kein gesetzlicher Pflicht-Hit, keine Hochstufung und kein Nachweis einer Überfälligkeit."
+    }
+  ]
+}

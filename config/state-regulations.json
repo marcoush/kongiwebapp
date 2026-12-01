@@ -1,0 +1,740 @@
+{
+  "version": "2026-11-23.2",
+  "reviewed_at": "2026-11-23",
+  "scope": "Recherchierter Grundbestand aller 16 Länder; keine vollständige Prüfung jedes Gebäudetyps. Restfragen explizit.",
+  "states": [
+    {
+      "code": "BW",
+      "name": "Baden-Württemberg",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "VwV-Brandverhütungsschau Nr.1–7; §47 Abs.1 LBO",
+        "scope": "Nr.2 named and comparably hazardous uses, including closed large garages, specific hazardous commercial operations and combustible-material storage over 1000m². A 200m² general business threshold is not established.",
+        "authority": "untere Baurechtsbehörde; commissioned experts possible",
+        "operator_duties": "Authority schedules/performs; owners may authorize operators for attendance; remediation follows an authority order and deadline.",
+        "interval": {
+          "years": 5,
+          "text": "maximum; shorter where justified",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "bw_fire",
+          "bw_fire_exceptions"
+        ],
+        "exceptions": "Nr.3 exceptions include federal buildings and above-ground mining-supervised buildings."
+      },
+      "technical_inspection": {
+        "legal_basis": "GaVO §16; VStättVO §37; VkVO §30",
+        "scope": "Konkrete Gebäudekategorie und Anlagenart der jeweiligen Vorschrift prüfen.",
+        "operator_duties": "Under GaVO and VStättVO: arrange examinations, supply documents/resources, remedy defects, retain recurring reports five years. Five-year retention is not an inspection period.",
+        "interval": {
+          "years": null,
+          "text": "GaVO §16: 3 Jahre bei Anwendbarkeit; VStättVO §37: 3 Jahre bei Anwendbarkeit; VkVO §30: 3 Jahre bei Anwendbarkeit",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "bw_gavo",
+          "bw_vstaett",
+          "bw_vkvo"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "Full Nr.2 object catalogue and each exemption must be matched before a definitive result."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "BY",
+      "name": "Bayern",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Feuerbeschau",
+        "legal_basis": "FBV §§1–7, current from 01.08.2025",
+        "scope": "Sonderbauten under Art.2 Abs.4 BayBO and other structures with concrete indications of substantial danger (§2).",
+        "authority": "Gemeinde; Landratsamt for gemeindefreie Gebiete",
+        "operator_duties": "Municipal inspection task. Municipality orders unresolved defect remediation (§6); the rule is not an automatic owner commission every six years.",
+        "interval": {
+          "years": null,
+          "text": "No general numeric interval verified; municipality decides under proper discretion; concrete dangerous conditions require action (§3).",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "by_fire"
+        ],
+        "exceptions": "§7 public-body/property treatment must be checked; Werkfeuerwehr performance can be delegated under §3(4)."
+      },
+      "technical_inspection": {
+        "legal_basis": "Sicherheitsanlagen-Prüfverordnung (SPrüfV) §§1–2",
+        "scope": "Sonderbauten and medium/large garages only for equipment required by a relevant ordinance, authority/expert demand, or approved/certified fire-safety proof. Seven listed equipment classes.",
+        "operator_duties": "Builder/operator commissions qualified expert inspection and keeps certificates/confirmations at least five years (§2(7)).",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "by_tech_scope",
+          "by_tech"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "All §2(3)–(6) equipment-specific expert/Sachkundige details must be read before an equipment-level answer."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "BE",
+      "name": "Berlin",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandsicherheitsschau / Betriebsüberwachung",
+        "legal_basis": "BetrVO §§5–7; five-year cycle under §5 Abs.2",
+        "scope": "Named categories: sales/assembly premises under BetrVO thresholds, hospitals, specified residential/care/day facilities, schools/higher education and lodging over 60 beds. Concrete danger can trigger other inspections.",
+        "authority": "Bauaufsichtsbehörde, possibly Berliner Feuerwehr participation",
+        "operator_duties": "Authority performs; operator presents fire/escape plans and technical examination records; owner may be invited.",
+        "interval": {
+          "years": 5,
+          "text": "maximum for §5(2) listed categories",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "be_fire",
+          "be_fire_interval",
+          "be_ordinance_index"
+        ],
+        "exceptions": "Not every Sonderbau or office automatically receives this periodic authority inspection."
+      },
+      "technical_inspection": {
+        "legal_basis": "Betriebs-Verordnung (BetrVO) §2 Abs.1–8; Prüfsachverständige Abs.2–3, Sachkundige Abs.5–6",
+        "scope": "Bauordnungsrechtlich erforderliche oder brandschutzrechtlich geregelte Anlagen: Lüftung mit Ausnahme einfacher Einzelraumanlagen; CO-Warnung; Rauchabzug; Druckbelüftung; Löschung mit Ausnahme trockener Steigleitungen ohne Druckerhöhung; Brandmeldung/Alarmierung; Sicherheitsstrom. Werkfeuerwehr-Sonderregel beachten.",
+        "operator_duties": "Prüfungen vor Nutzungsaufnahme, nach wesentlicher Anlagenänderung und alle drei Jahre veranlassen; wiederkehrende Berichte mindestens fünf Jahre aufbewahren; Unterlagen/Arbeitskräfte bereitstellen.",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre",
+          "verified": true,
+          "verification_status": "primary_current_text_verified_in_browser"
+        },
+        "source_ids": [
+          "be_tech_current"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "Anwendbarkeit im konkreten Gebäude und Werkfeuerwehr-Sonderregel prüfen; Sicherheitsbeleuchtung nicht als Sachverständigenprüfung ausgeben."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "BB",
+      "name": "Brandenburg",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "BbgBKG §33; BrVSchV §§2,5,7–11 and annex",
+        "scope": "Object list in annex; object/nature/usage-specific classification required.",
+        "authority": "Brandschutzdienststelle",
+        "operator_duties": "Authority carries out; owners/possessors/users should attend, supply required documents and inform authority of ordered remediation.",
+        "interval": {
+          "years": null,
+          "text": "object-specific; verified examples 5 years for large garages and underground/closed medium garages, 3 for anchored hotel/restaurant ships, 2 for large-airport terminals",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "bb_fire",
+          "bb_fire_annex"
+        ],
+        "exceptions": "§11 waiver only on application, qualifying expert evidence and written authority decision; not automatic self-exemption."
+      },
+      "technical_inspection": {
+        "legal_basis": "Brandenburgische Sicherheitstechnische Gebäudeausrüstungs-Prüfverordnung (BbgSGPrüfV) §§1–3",
+        "scope": "Listed special-use buildings, medium/large garages, high-rises and other Sonderbauten where equipment is required or subject to building-law fire requirements; §1(2) also covers certain other buildings.",
+        "operator_duties": "Commission Prüfsachverständige; supply resources/documents; remedy defects; provide initial/change reports to authority and retain recurring reports five years.",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "bb_tech"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "Complete fire-inspection annex mapping remains necessary. The /bbgsgpruefv_2015/6 URL is historical; use /bbgsgpruefv current text."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "HB",
+      "name": "Bremen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "BremHilfeG §12 Abs.1 Nr.6, Abs.4; local laws differ",
+        "scope": "Determine Bremen city or Bremerhaven first. Bremerhaven uses OG BVS BHV §3/Anlage1.",
+        "authority": "Berufsfeuerwehr of the respective Stadtgemeinde",
+        "operator_duties": "Authority inspection task; local statute controls object selection, procedure and risk adjustments. Specific owner participation duties require local text.",
+        "interval": {
+          "years": null,
+          "text": "No uniform state-wide numeric interval verified. Bremerhaven has 1/3/6-year object categories; large garages 6, hospitals/general schools 3, vocational schools 6.",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "hb_law",
+          "hb_bremerhaven"
+        ],
+        "exceptions": "Bremerhaven allows exceptional inspections and adjusted risk-based cycles. Its six-year large-garage rule must not be applied to every >400m² garage or to Bremen city."
+      },
+      "technical_inspection": {
+        "legal_basis": "Bremische Anlagenprüfverordnung (BremAnlPrüfV), 07.01.2016 §§1–2",
+        "scope": "Defined building-type list, not all commercial premises; verified examples sales premises >2000m² and assembly occupancy thresholds.",
+        "operator_duties": "Detailed current §2 owner/operator/report obligations require full-text retrieval before final equipment-specific answer.",
+        "interval": {
+          "years": null,
+          "text": "Anlagen- und objektbezogene Frist anhand der aktuellen vollständigen Landesgrundlage bestätigen.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt."
+          },
+          "verification_status": "official indexed current text; direct retrieval 403"
+        },
+        "source_ids": [
+          "hb_tech",
+          "hb_draft_status"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "Stadtgemeinde Bremen exact local current fire-inspection catalogue and intervals not verified.",
+        "BremAnlPrüfV-2026 consultation draft is not confirmed enacted; check promulgation before switching bases.",
+        "Complete current technical scope and exemptions not retrieved."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "HH",
+      "name": "Hamburg",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "Feuerwehrgesetz §6; BVSVO §§1–5",
+        "scope": "BVSVO object groups; includes conditionally underground large garages connected to other covered objects; other hazardous objects under §1(2).",
+        "authority": "Feuerwehr Hamburg, Sachgebiet F0424",
+        "operator_duties": "Authority performs and informs affected owner/possessor; defects may trigger follow-up and responsible-authority measures.",
+        "interval": {
+          "years": null,
+          "text": "§2 target cycles: 3 years for §1(1) Nos.2,3,5,6,7,10,13; 5 years for Nos.1,4,8,9,11,12,14; discretionary for §1(2); shorter possible",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "hh_fire",
+          "hh_fire_authority"
+        ],
+        "exceptions": "Not a blanket Sonderbau or commercial-size rule. Old six-year scheme was replaced with effect from February 2010."
+      },
+      "technical_inspection": {
+        "legal_basis": "Prüfverordnung (PrüfVO), 11.11.2025 §§1–2",
+        "scope": "Specified sales, assembly, hospital/care, lodging, high-rise and closed large-garage categories where required/fire-regulated; schools only safety power. §1(2): industrial/commercial halls >2000m² approved before 31.12.2025, with exception upon substantial-change approval after 01.01.2026.",
+        "operator_duties": "Builder arranges commissioning/change examination; operator other examinations; appoint Prüfsachverständige and provide resources/documents. Partial equipment examinations prohibited.",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "hh_tech",
+          "hh_tech_official_copy"
+        ],
+        "qualification": "Qualifikation nach Anlagenart und Landesrecht prüfen."
+      },
+      "unresolved": [
+        "BVSVO §1 was amended in 2025; current complete category wording must be checked before category matching. Original official text verifies interval scheme, but full amended consolidation was not accessible.",
+        "Do not cite superseded PVO §14 as current 2026 technical basis."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "HE",
+      "name": "Hessen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Gefahrenverhütungsschau",
+        "legal_basis": "GVSV §§1–3,6 und Anlage1; HBKG §15",
+        "scope": "Objektliste gemäß Anlage1; keine pauschale Flächengrenze für sämtliche Gewerbenutzungen.",
+        "authority": "Leitung der Berufsfeuerwehr; bei eigenem Bauaufsichtsamt Stadtbrandinspektion/Feuerwehrleitung; sonst Kreisbrandinspektion (§2).",
+        "operator_duties": "Prüf- und Wartungsberichte zugänglich machen (§3 Abs.3); konkrete Anordnungen zur Mängelbeseitigung beachten.",
+        "interval": {
+          "years": 5,
+          "text": "5 Jahre – Sollintervall",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "he-gvsv"
+        ],
+        "exceptions": "Anlassbezogene zusätzliche Schau möglich, insbesondere bei sofort handlungsbedürftigen Mängeln."
+      },
+      "technical_inspection": {
+        "legal_basis": "TPrüfV §§1–3",
+        "scope": "Bauordnungsrechtlich erforderliche Anlagen in den in §1 genannten Sonderbauten; Garagen >1000 m² Nutzfläche einschließlich Verkehrsflächen, Beherbergung >100 Gastbetten; sonstige Sonderbauten bei Einzelanordnung.",
+        "operator_duties": "Bauherrschaft/Betreiber beauftragt bauaufsichtlich anerkannte Prüfsachverständige, beseitigt Mängel fristgerecht und bewahrt Berichte mindestens sechs Jahre auf.",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre – Regelfrist, behördlich abweichend festsetzbar",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "he-tpruefv"
+        ],
+        "qualification": "Bauherrschaft/Betreiber beauftragt bauaufsichtlich anerkannte Prüfsachverständige, beseitigt Mängel fristgerecht und bewahrt Berichte mindestens sechs Jahre auf."
+      },
+      "unresolved": [
+        "fire: GVSV laut §7 bis 31.12.2026 befristet; Nachfolgeregelung vor Verwendung ab 2027 prüfen.",
+        "technical: TPrüfV bis 31.12.2027 befristet."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "MV",
+      "name": "Mecklenburg-Vorpommern",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "BrdverhschauVO M-V §3 und Anlage1 (2023)",
+        "scope": "Anlage1: z.B. Versammlungsstätten >200 Personen, Verkaufsstätten >800 m², allgemeinbildende Schulen: drei Jahre. Großgaragen und unterirdische geschlossene Mittelgaragen >500 m² in Verbindung mit andersgenutzten Gebäuden: fünf Jahre.",
+        "authority": "Brandschutzdienststellen/Berufsfeuerwehren, örtliche Feuerwehr wird beteiligt; Zuständigkeitsdetails §2 objektbezogen prüfen.",
+        "operator_duties": "Teilnahme, Unterlagen und konkrete behördliche Anforderungen objektbezogen klären.",
+        "interval": {
+          "years": null,
+          "text": "Objektabhängige Maximalfristen drei oder fünf Jahre",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "mv-brandschau",
+          "mv-objekte"
+        ],
+        "exceptions": "Zusätzliche Objekte/Schauen und kürzere Fristen im begründeten Einzelfall möglich. Wohnungen einschließlich Nebenräumen grundsätzlich ausgenommen, außer besonderem Anlass. Sonderregeln für Bundes-/Landesobjekte und Bergaufsicht."
+      },
+      "technical_inspection": {
+        "legal_basis": "BauPrüfVO M-V §§28–29",
+        "scope": "Konkrete Gebäudekategorie und Anlagenart der jeweiligen Vorschrift prüfen.",
+        "operator_duties": "Prüfsachverständige für technische Anlagen; Anerkennungsbehörde ist Ingenieurkammer M-V.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": 3,
+            "text": "3 Jahre – Vorläufig recherchierter Dreijahresturnus",
+            "detail": {}
+          },
+          "verification_status": "partial_primary_verification"
+        },
+        "source_ids": [
+          "mv-baupruef"
+        ],
+        "qualification": "Prüfsachverständige für technische Anlagen; Anerkennungsbehörde ist Ingenieurkammer M-V."
+      },
+      "unresolved": [
+        "fire: 2004-Verordnung wurde 2023 aufgehoben. Alte pauschale Kategorien sind nicht als aktuelle Regel verwenden.",
+        "technical: Anerkennungsbehörde und Normtitel primär bestätigt; Detailtext zu Umfang/Frist über verlinktes PDF vor produktiver Übernahme noch prüfen."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "NI",
+      "name": "Niedersachsen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "NBrandSchG §27",
+        "scope": "Erhöhte Brandgefahr bzw. besondere Umweltgefährdung oder Gefährdung vieler Menschen/erheblicher Sachwerte.",
+        "authority": "Landkreis mit Brandschutzprüferinnen/Brandschutzprüfern; Gemeinden mit Berufsfeuerwehr durch bestellte Beschäftigte.",
+        "operator_duties": "Teilnahme, Unterlagen und konkrete behördliche Anforderungen objektbezogen klären.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "Regelmäßige Zeitabstände, kommunal festgelegt",
+            "detail": {}
+          },
+          "verification_status": "interval_supported_by_official_answer_current_portal_link_inaccessible"
+        },
+        "source_ids": [
+          "ni-brandschau",
+          "ni-current-law"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "DVO-NBauO §30; NBauPrüfVO 2026",
+        "scope": "Nur §30 Abs.1 genannte Gebäude mit Abs.2 genannten technischen Anlagen, wenn bauordnungsrechtlichen Anforderungen dienend.",
+        "operator_duties": "Bauherrschaft/Betreiber veranlasst Prüfung. Seit 01.09.2026 neue NBauPrüfVO für Prüfsachverständige beachten.",
+        "interval": {
+          "years": 3,
+          "text": "3 Jahre – Höchstabstand",
+          "verified": true,
+          "verification_status": "interval_and_2026_terminology_primary_confirmed"
+        },
+        "source_ids": [
+          "ni-technical",
+          "ni-nbaupruefvo-2026",
+          "ni-dvo-amendment-2026"
+        ],
+        "qualification": "Bauherrschaft/Betreiber veranlasst Prüfung. Seit 01.09.2026 neue NBauPrüfVO für Prüfsachverständige beachten."
+      },
+      "unresolved": [
+        "fire: Keinen landesweit pauschalen Sechsjahresturnus aus §27 ableiten. Das Land erläutert kommunale Festlegung des Überprüfungszeitraums."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "NW",
+      "name": "Nordrhein-Westfalen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Brandverhütungsschau",
+        "legal_basis": "BHKG §26",
+        "scope": "Erhöhte Brand-/Explosionsgefahr oder Gefährdung vieler Personen/bedeutender Sachwerte; kein Automatismus Gewerbe >200 m² oder Garage >400 m².",
+        "authority": "Aufgabe der Gemeinde; qualifizierte Personen nach §26 Abs.2.",
+        "operator_duties": "Eigentum/Besitz muss Schau nach §44 dulden.",
+        "interval": {
+          "years": 6,
+          "text": "6 Jahre – Höchstabstand, nach Gefährdungsgrad kürzer",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "nw-bhkg"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "PrüfVO NRW §§1–2",
+        "scope": "Nur erfasste technische Anlagen und Gebäude nach §1; bauordnungsrechtlich geforderte Brandschutzmaßnahmen einschließen.",
+        "operator_duties": "Erstprüfung durch Bauherrschaft, wiederkehrende Prüfung durch Betreiber veranlasst/bezahlt; Prüfsachverständige prüfen Wirksamkeit/Betriebssicherheit einschließlich Zusammenwirken.",
+        "interval": {
+          "years": null,
+          "text": "§1 Abs.1 Satz2 Nr.1–8: 3 Jahre; §1 Abs.1 Satz2 Nr.9–11: 6 Jahre",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "nw-pruefvo"
+        ],
+        "qualification": "Erstprüfung durch Bauherrschaft, wiederkehrende Prüfung durch Betreiber veranlasst/bezahlt; Prüfsachverständige prüfen Wirksamkeit/Betriebssicherheit einschließlich Zusammenwirken."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "RP",
+      "name": "Rheinland-Pfalz",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "Gefahrenverhütungsschau",
+        "legal_basis": "LBKG §32; GVSLVO §5",
+        "scope": "Objektkatalog und Gefährdung prüfen.",
+        "authority": "Kreisverwaltung bzw. Stadtverwaltung kreisfreier Städte als Brandschutzdienststelle.",
+        "operator_duties": "Eigentümer/Besitzer/Nutzungsberechtigte dulden Schau und ermöglichen gesetzlich vorgesehenen Zutritt.",
+        "interval": {
+          "years": 5,
+          "text": "5 Jahre – In der Regel",
+          "verified": true,
+          "verification_status": "primary_or_authority_guidance_researched"
+        },
+        "source_ids": [
+          "rp-brandschau",
+          "rp-lbkg"
+        ],
+        "exceptions": "Kürzere Frist bei öffentlichem Interesse möglich; konkreten GVSLVO-Anwendungsbereich prüfen."
+      },
+      "technical_inspection": {
+        "legal_basis": "AnlPrüfVO vom 13.07.2022 §§1–2 und Anlage",
+        "scope": "Erfasste technische Anlagen in den Sonderbauten nach §1; ergänzend Baugenehmigung prüfen.",
+        "operator_duties": "Bauherrschaft/Betreiber beauftragt Prüfsachverständige; Wirksamkeit und Betriebssicherheit einschließlich Zusammenwirken werden geprüft.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "Anlagenabhängige Fristen gemäß Anlage, regelmäßig drei oder sechs Jahre",
+            "detail": {}
+          },
+          "verification_status": "original_law_and_current_authority_guidance_confirmed_consolidated_details_need_check"
+        },
+        "source_ids": [
+          "rp-anlpruefvo",
+          "rp-technical-authority"
+        ],
+        "qualification": "Bauherrschaft/Betreiber beauftragt Prüfsachverständige; Wirksamkeit und Betriebssicherheit einschließlich Zusammenwirken werden geprüft."
+      },
+      "unresolved": [
+        "fire: Ältere Fundstellen nennen LBKG §33; aktuelle amtliche LFKA-Fassung bezeichnet §32.",
+        "technical: HTechAnlV von 1990 wurde 2022 aufgehoben. Originalverkündung nicht als unveränderten konsolidierten Anwendungsbereich ausgeben; Änderungen 2022/2023/2025 beachten."
+      ],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "SL",
+      "name": "Saarland",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "SBKG und Gefahrenverhütungsschau-Verordnung",
+        "legal_basis": "SBKG und Gefahrenverhütungsschau-Verordnung § 35 SBKG; §§ 2, 3, 5, 6 Gefahrenverhütungsschau-Verordnung",
+        "scope": "§2-Objektkatalog: unter anderem Hochhäuser>22m, Verkaufsstätten>2000m², bestimmte Versammlungsstätten, Gaststätten>100Gastplätze, Beherbergung>12Betten, Industrie/Lager>1600m² oder Lagergut>7,5m, Garagen>1000m²; Einzelfallanordnungen möglich. Jeweils genaue Begriffsbestimmungen prüfen.",
+        "authority": "Gemeinde; Durchführung je nach Personal/Ausstattung; mögliche Beauftragung von Prüfsachverständigen für Brandschutz.",
+        "operator_duties": "Duldung, Zutritt/Auskünfte und fristgerechte Mängelbeseitigung; eine behördliche Schau ist keine selbständig beauftragte Anlagenprüfung.",
+        "interval": {
+          "years": null,
+          "text": "Regelmäßig5Jahre; Krankenhäuser/Versammlungsstätten3Jahre. Gemeinde kann objektbezogen1–10Jahre festlegen; bei Krankenhäusern/Versammlungsstätten keine Verlängerung.",
+          "verified": true,
+          "verification_status": "primary_current_text_verified_in_browser"
+        },
+        "source_ids": [
+          "sl-sbkg",
+          "sl-gvs"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "TPrüfVO § 1; § 2 Abs. 1 bis 5",
+        "scope": "Aufgezählte Sonderbauten: Verkaufs-/Versammlungs-/Beherbergungsstätten, Krankenhäuser, bestimmte Heime, Hochhäuser, Mittel-/Großgaragen, Schulen; weitere Sonderbauten bei Einzelanordnung. Aufgezählte technische Anlagen mit Ausnahmen.",
+        "operator_duties": "Bauherr/Betreiber veranlasst Prüfungen und hält Unterlagen bereit; Erst-/Änderungsberichte an Bauaufsicht, wiederkehrende Berichte mindestens 5 Jahre aufbewahren.",
+        "interval": {
+          "years": 3,
+          "text": "Vor erster Inbetriebnahme der baulichen Anlage, unverzüglich nach wesentlicher technischer Änderung, wiederkehrend innerhalb von 3 Jahren.",
+          "verified": true,
+          "verification_status": "primary_verified"
+        },
+        "source_ids": [
+          "sl-tech"
+        ],
+        "qualification": "Anerkannte Prüfsachverständige; Bauaufsicht kann kürzere Fristen/zusätzliche Prüfungen anordnen."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "SN",
+      "name": "Sachsen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "SächsBRKG; ergänzend SMI-Empfehlung 2016",
+        "legal_basis": "SächsBRKG; ergänzend SMI-Empfehlung 2016 § 22 SächsBRKG; Nummer 4 und Anlage 1 Empfehlung 2016",
+        "scope": "Erhöhte Brand-/Explosionsgefahr oder Gefahr für zahlreiche Personen/unwiederbringliches Kulturgut; Waldflächen gesondert behandeln.",
+        "authority": "Gemeinde/örtliche Brandschutzbehörde; Feuerwehrpersonal mit erforderlicher Eignung, Unterstützung des Landkreises möglich.",
+        "operator_duties": "Eigentümer/Besitzer dulden die Schau, gewähren Zugang und erforderliche Einsicht/Auskünfte; behördliche Mängelfristen beachten.",
+        "interval": {
+          "years": null,
+          "text": "§ 22 schreibt regelmäßige Schau vor, keine einheitliche Jahreszahl. Empfehlung 2016 differenziert überwiegend 3 bzw. 5 Jahre nach Objektart; kommunale Festlegung und konkrete Gefahr beachten.",
+          "verified": true,
+          "verification_status": "primary_verified"
+        },
+        "source_ids": [
+          "sn-brkg",
+          "sn-gvs-recommendation"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "SächsTechPrüfVO § 1; § 2 Abs. 1, 2, 4, 6 bis 8",
+        "scope": "Bauordnungsrechtlich geforderte/brandschutzrechtlich geregelte Technik in den in § 1 genannten Sonderbauten, Mittel-/Großgaragen und bei Einzelanordnung. Lüftung, CO, Rauchabzug, Druckbelüftung, Löschung mit Ausnahme trockener Steigleitungen ohne Druckerhöhung, Brandmeldung/Alarmierung, Sicherheitsstrom.",
+        "operator_duties": "Bauherr/Betreiber beauftragt auf eigene Kosten, beseitigt gefährliche Mängel unverzüglich und sonstige in angemessener Frist; wiederkehrende Berichte mindestens 5 Jahre aufbewahren.",
+        "interval": {
+          "years": 3,
+          "text": "Vor erster technischer Inbetriebnahme, unverzüglich nach wesentlicher Änderung, wiederkehrend alle 3 Jahre.",
+          "verified": true,
+          "verification_status": "primary_verified"
+        },
+        "source_ids": [
+          "sn-tech"
+        ],
+        "qualification": "Prüfsachverständige für technische Anlagen; Bauaufsicht kann Fristen verkürzen."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "ST",
+      "name": "Sachsen-Anhalt",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "BrSchG und BrSiVO",
+        "legal_basis": "BrSchG und BrSiVO § 19 BrSchG; §§ 1, 3, 4, 5 BrSiVO",
+        "scope": "Brandsicherheitsschauobjekte nach Gefährdungskriterien; Anlage enthält Beispiele, die zuständige Behörde muss besondere Kriterien im Einzelfall prüfen.",
+        "authority": "Zuständige Brandschutzbehörde; nur Personen mit Befähigung als Brandschutzprüfer/in. Genaue Zuständigkeit nach aktueller BrSchG-Fassung abgleichen.",
+        "operator_duties": "Duldung, Teilnahme einer verantwortlichen betriebskundigen Person und Vorlage der erforderlichen Unterlagen; Mängel werden mit angemessener Frist angeordnet und nachkontrolliert.",
+        "interval": {
+          "years": 5,
+          "text": "Abstand höchstens 5 Jahre; Verkürzung bei besonderer Gefährdung und zusätzliche Schau bei Mängelhinweisen. Andere Prüfzeiträume bleiben bestehen.",
+          "verified": true,
+          "verification_status": "primary_verified"
+        },
+        "source_ids": [
+          "st-gvs"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "TAnlVO §§ 1, 2",
+        "scope": "Technische Anlagen/Einrichtungen im normativ bestimmten Geltungsbereich; vollständige Gebäudekategorien und Sachverständigen-/Sachkundigenzuordnung noch anhand aktueller Norm prüfen.",
+        "operator_duties": "Prüfaufträge entsprechend Anlagenart und Genehmigungsauflagen veranlassen.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "",
+            "detail": {
+              "years": null,
+              "candidate": "Regel 3 Jahre, Blitzschutz 5 Jahre; vor erster Inbetriebnahme und nach wesentlicher Änderung. Behördlicher Anwendungsfall bestätigt dies, Volltextabgleich steht aus."
+            }
+          },
+          "verification_status": "primary_application_verified_norm_fulltext_pending"
+        },
+        "source_ids": [
+          "st-tech",
+          "st-tech-application"
+        ],
+        "qualification": "Je Anlagenart anerkannte Prüfsachverständige oder Sachkundige."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "SH",
+      "name": "Schleswig-Holstein",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "BrSchG und BVSVO",
+        "legal_basis": "BrSchG und BVSVO § 23 BrSchG; § 4 BVSVO",
+        "scope": "Besonders brand-/explosionsgefährdete Anlagen oder mögliche Gefährdung zahlreicher Personen; Denkmale bei Erforderlichkeitsbezeichnung. Berg-/atomaufsichtlich ständig überwachte Anlagen ausgenommen laut amtlicher Leistungsbeschreibung.",
+        "authority": "Kreise und kreisfreie Städte; Sonderzuständigkeit GMSH nach Verordnung November 2026 berücksichtigen.",
+        "operator_duties": "Teilnahme selbst oder durch Vertretung; behördliche Mängelfristen und Nachschau. Amtswegige Maßnahme ersetzt andere Bau-/Brandschutzprüfungen nicht.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "",
+            "detail": {
+              "years": null,
+              "candidate": "6 Jahre; qualifizierter Erstfall unter Voraussetzungen 12 Jahre; Verkürzungen beachten. Aktuellen BVSVO-Volltext vor Freigabe verifizieren."
+            }
+          },
+          "verification_status": "scope_primary_verified_interval_pending"
+        },
+        "source_ids": [
+          "sh-gvs-service",
+          "sh-gmsh-2026"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "PrüfVO, Neufassung vom 13.12.2023 §§ 1, 2",
+        "scope": "Normkatalog der Sonderbauten und bauordnungsrechtliche Erforderlichkeit prüfen; keine allgemeine Pflicht für jedes Gebäude.",
+        "operator_duties": "Bauherr/Betreiber veranlasst normativ geforderte Prüfungen.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "",
+            "detail": {
+              "years": null,
+              "candidate": "Vor erster Nutzung, nach relevanten Änderungen und wiederkehrend mindestens alle 3 Jahre; nur nach Volltextabgleich automatisieren."
+            }
+          },
+          "verification_status": "primary_fulltext_pending"
+        },
+        "source_ids": [
+          "sh-building-law",
+          "sh-tech"
+        ],
+        "qualification": "Prüfsachverständige für technische Anlagen."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    },
+    {
+      "code": "TH",
+      "name": "Thüringen",
+      "reviewed_at": "2026-11-23",
+      "fire_inspection": {
+        "name": "ThürBKG und GefVerhSchauV TH",
+        "legal_basis": "ThürBKG und GefVerhSchauV TH GefVerhSchauV TH §§ 1 bis 3; aktuelle ThürBKG-Zuordnung prüfen",
+        "scope": "Gefährdungsabhängige bauliche Anlagen, differenzierte Ausnahmen; neue ThürBKG-Fassung seit 01.01.2025 beachten.",
+        "authority": "Zuständige Behörde/feuerwehrtechnische Bedienstete nach Gesetz und Verordnung; konkrete Zuständigkeit aktuell abgleichen.",
+        "operator_duties": "Behördliche Durchführung und konkrete Anordnungen beachten; kein pauschaler selbst zu beauftragender 5-Jahresnachweis.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": null,
+            "text": "",
+            "detail": {
+              "years": null,
+              "candidate": "Behörde bestimmt Abstand; Abstände sollen 5 Jahre nicht überschreiten (§ 3 Abs. 1 Nr. 1). Soll-Regel nicht als starre allgemeine Betreiberfrist darstellen."
+            }
+          },
+          "verification_status": "primary_fulltext_pending"
+        },
+        "source_ids": [
+          "th-gvs",
+          "th-tlfks"
+        ],
+        "exceptions": ""
+      },
+      "technical_inspection": {
+        "legal_basis": "ThürTechPrüfVO §§ 1, 2",
+        "scope": "Verkaufs-/Versammlungs-/Beherbergungsstätten, Krankenhäuser, Hochhäuser, Mittel-/Großgaragen und Schulen nach Normabgrenzung; bauordnungsrechtlich geforderte oder hinsichtlich Brandschutz geregelte Anlagen.",
+        "operator_duties": "Bauherr/Betreiber veranlasst Prüfungen und stellt Hilfen/Unterlagen bereit.",
+        "interval": {
+          "years": null,
+          "text": "Objektbezogen mit der zuständigen Stelle klären; aktuelle Detailfassung noch nicht vollständig bestätigt.",
+          "verified": false,
+          "research_candidate": {
+            "years": 3,
+            "text": "Amtliche Erstverkündung: vor erster Inbetriebnahme der baulichen Anlage, unverzüglich nach wesentlicher technischer Änderung, wiederkehrend innerhalb 3 Jahren.",
+            "detail": {
+              "years": 3,
+              "text": "Amtliche Erstverkündung: vor erster Inbetriebnahme der baulichen Anlage, unverzüglich nach wesentlicher technischer Änderung, wiederkehrend innerhalb 3 Jahren.",
+              "currentness": "Aktuelle konsolidierte Fassung und Entfristung noch abgleichen."
+            }
+          },
+          "verification_status": "original_primary_verified_current_consolidation_pending"
+        },
+        "source_ids": [
+          "th-tech-original"
+        ],
+        "qualification": "Prüfsachverständige für technische Anlagen und Einrichtungen."
+      },
+      "unresolved": [],
+      "automation_policy": "Nur bedingte Orientierung; Objektkatalog, Baugenehmigung und Anlagenausführung prüfen. Research candidates nie als aktive Frist injizieren."
+    }
+  ]
+}

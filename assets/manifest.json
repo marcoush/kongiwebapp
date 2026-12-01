@@ -1,0 +1,95 @@
+{
+  "version": "2026-11-24.5",
+  "technical_asset_groups": 20,
+  "states": 16,
+  "sources_manifest": "knowledge/sources/manifest.json",
+  "files": [
+    {
+      "path": "config/analysis-statuses.json",
+      "bytes": 2009,
+      "sha256": "074b86fac44ca409258c7fdf519a5c42913307e5d24fad646aa0cd95cb4d22ea"
+    },
+    {
+      "path": "config/area-input-policy.json",
+      "bytes": 1463,
+      "sha256": "1beb89211dd7b303eef539e178adcdc0d5a308552eebb6409ac9ef8ed7ad6d09"
+    },
+    {
+      "path": "config/asset-catalog.json",
+      "bytes": 5973,
+      "sha256": "f7cceb230c9cdc87d2d67487066e50892eaa2b8f01f8f5b259a4e44b1fba741c"
+    },
+    {
+      "path": "config/federal-operator-rules.json",
+      "bytes": 7599,
+      "sha256": "cbe15120083c96e73d01fc411a450d245b3174f64db196fc932a63863ac9f6a3"
+    },
+    {
+      "path": "config/germany-states-map.json",
+      "bytes": 22131,
+      "sha256": "3115e63ef4c6a1db71394864000e501e5a8d0547fd8187f3856f22f226979fc7"
+    },
+    {
+      "path": "config/house-visual-builder.json",
+      "bytes": 1436,
+      "sha256": "8c8dc8d8ed0d2e2d120e2eee2975e9ab5309b990554e79d4eb7b341da8fb713c"
+    },
+    {
+      "path": "config/input-schema.json",
+      "bytes": 1169,
+      "sha256": "c02bf63f25a4c13d7942afa230fe84337117f965feef236c077053030aba0e55"
+    },
+    {
+      "path": "config/next-step-indicators.json",
+      "bytes": 297,
+      "sha256": "31b8fdc834e0ae65255430d3eec9e4dabac469921bcc60adec9422aa78f0046e"
+    },
+    {
+      "path": "config/rule-candidates.json",
+      "bytes": 1487,
+      "sha256": "428fcd6513569f6f9b052ca2d9ba811f20cd8016f365706e9691099d18b44054"
+    },
+    {
+      "path": "config/state-regulations.json",
+      "bytes": 42264,
+      "sha256": "278c667a7fece2497630e4bd53dc281f8211a0dde13d01bfc1ab5364b82f5b23"
+    },
+    {
+      "path": "config/state-ui-copy.json",
+      "bytes": 10629,
+      "sha256": "0b23e76de6665ce75d49ef5f60d0e1497e24636501ea05c388cf04694892685c"
+    },
+    {
+      "path": "config/technical-rules.json",
+      "bytes": 7890,
+      "sha256": "5b54ed91f0effd1b7759112e0a0902ef2d4a04f8b1a41f5264a8b65bb056dc03"
+    },
+    {
+      "path": "prompts/building-analysis.md",
+      "bytes": 6030,
+      "sha256": "40d99ac45bc65084bde8c4763d5cacc2e395a3cc3de51611c24da94cf013239e"
+    },
+    {
+      "path": "design/gebaeudecheck-style.css",
+      "bytes": 30959,
+      "sha256": "809537a3d00bae1d909c695465b6a8a4e37c9619d8bf44cd3770441f70e3863c"
+    },
+    {
+      "path": "design/gebaeudecheck-ui-v2.html",
+      "bytes": 107110,
+      "sha256": "9d8d037d797e43134f60f7e9884b1708c070d6af7bb4e751179f4771273ac2ef"
+    },
+    {
+      "path": "public/gebaeudecheck-ui-v2.html",
+      "bytes": 107110,
+      "sha256": "9d8d037d797e43134f60f7e9884b1708c070d6af7bb4e751179f4771273ac2ef"
+    }
+  ],
+  "visual_assets": {
+    "images": [],
+    "font": "Helvetica Neue für Fließtext; GFS Didot für ausgewählte Überschriften via Google Fonts, mit Times New Roman als Fallback",
+    "preview_icons": "Icons für Warnung und Info als lokale SVG-Komponenten; keine externen Bilddateien erforderlich",
+    "styles": "design/gebaeudecheck-style.css ist die Quelle; die Vorschau bettet dieses Stylesheet ein. Das Gebäudeschema wird deterministisch aus config/house-visual-builder.json zusammengesetzt. Die Umrisse und Länderflächen stammen aus config/germany-states-map.json; Quelle und Lizenzangabe sind dort dokumentiert."
+  },
+  "secrets": ".env und secrets/ sind weder Assets noch Bestandteil dieses Verzeichnisses oder des Docker-Build-Kontexts."
+}

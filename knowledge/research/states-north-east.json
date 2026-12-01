@@ -1,0 +1,362 @@
+{
+  "checkedAt": "2026-11-23",
+  "researchPolicy": "Nur als primary_verified markierte Angaben dürfen ohne weitere Prüfung als belastbare Frist verwendet werden. Kandidaten mit offenem Volltext-/Aktualitätsabgleich nicht automatisieren.",
+  "sources": [
+    {
+      "id": "sl-sbkg",
+      "title": "SBKG Saarland, amtlicher Download",
+      "url": "https://www.saarland.de/mibs/DE/institution/landesfeuerwehrschule/service/downloads/101_Gesetz_SBKG_2023.pdf?__blob=publicationFile&v=4",
+      "references": [
+        "§ 35"
+      ],
+      "verification": "Amtlicher Suchindex-Auszug bestätigt regelmäßige Gefahrenverhütungsschau; Volltextabruf 403."
+    },
+    {
+      "id": "sl-gvs",
+      "title": "Gefahrenverhütungsschau-Verordnung Saarland",
+      "url": "https://recht.saarland.de/bssl/document/jlr-NNLSL0000A335",
+      "references": [
+        "§§ 2, 3, 5, 6"
+      ],
+      "verification": "Aktuelle Gesamtausgabe im amtlichen Browserportal am23.11.2026 vollständig gelesen; zuletzt geändert12.11.2015. §§2,3,5,6 bestätigt.",
+      "download_url": "https://recht.saarland.de/jportal/recherche3doc/BrandschauV_SL_2009.pdf?json=%7B%22format%22%3A%22pdf%22%2C%22docPart%22%3A%22X%22%2C%22docId%22%3A%22jlr-NNLSL0000A335%22%2C%22portalId%22%3A%22bssl%22%7D&_=%2FBrandschauV_SL_2009.pdf"
+    },
+    {
+      "id": "sl-tech",
+      "title": "Technische Prüfverordnung Saarland, amtlicher Volltext",
+      "url": "https://www.saarland.de/SharedDocs/Downloads/DE/mibs/tp_bauen_und_wohnen/ba_bt_gesetze/verfahren_pruefung/Technische_Pr%C3%BCfVO.pdf?__blob=publicationFile&v=1",
+      "references": [
+        "§ 1",
+        "§ 2 Abs. 1 bis 5"
+      ],
+      "verification": "Amtlichen PDF-Volltext gelesen; bereitgestellter Stand 2015."
+    },
+    {
+      "id": "sn-brkg",
+      "title": "SächsBRKG, aktuelle REVOSax-Fassung",
+      "url": "https://revosax.sachsen.de/vorschrift/4911",
+      "references": [
+        "§ 22"
+      ],
+      "verification": "Amtlicher aktueller Volltext/Suchindex."
+    },
+    {
+      "id": "sn-gvs-recommendation",
+      "title": "SMI-Empfehlungen zur Durchführung der Brandverhütungsschau vom 29. April 2016",
+      "url": "https://www.bevoelkerungsschutz.sachsen.de/download/Empfehlung_Brandverhuetungsschau.pdf",
+      "references": [
+        "Nummer 4",
+        "Anlage 1"
+      ],
+      "verification": "Amtlicher PDF-Link und amtliche FAQ bestätigen Empfehlung 2016; Fristentabelle zusätzlich in Textspiegel lesbar. Empfehlungen sind keine pauschale gesetzliche Frist."
+    },
+    {
+      "id": "sn-tech",
+      "title": "Sächsische Technische Prüfverordnung, aktuelle REVOSax-Fassung",
+      "url": "https://www.recht.sachsen.de/vorschrift/4130-Saechsische-Technische-Pruefverordnung",
+      "references": [
+        "§ 1",
+        "§ 2 Abs. 1, 2, 4, 6 bis 8"
+      ],
+      "verification": "Amtlichen Volltext gelesen, gültig seit 11.11.2014; Portalstand 10.11.2026."
+    },
+    {
+      "id": "st-gvs",
+      "title": "Verordnung über die Brandsicherheitsschau, amtlicher IBK-Download",
+      "url": "https://ibk-heyrothsberge.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/MI/IDF/IBK/Dokumente/Service/Downloads_Rechtsvorschriften/BS_Verordnungen/brandsicherheitsschau_ver.pdf",
+      "references": [
+        "§ 1",
+        "§ 3",
+        "§ 4",
+        "§ 5",
+        "Anlage"
+      ],
+      "verification": "Amtlichen Volltext gelesen; bereitgestellte Verordnung vom 23.08.2004."
+    },
+    {
+      "id": "st-tech",
+      "title": "TAnlVO Sachsen-Anhalt, Landesrecht",
+      "url": "https://landesrecht.sachsen-anhalt.de/bsst/document/jlr-TechAnlVSTrahmen",
+      "references": [
+        "§§ 1, 2"
+      ],
+      "verification": "Amtliches Portal liefert nur JavaScript-Hinweis."
+    },
+    {
+      "id": "st-tech-application",
+      "title": "LVwA-Genehmigungsbescheid mit TAnlVO-Prüfauflagen",
+      "url": "https://lvwa.sachsen-anhalt.de/fileadmin/Bibliothek/Politik_und_Verwaltung/LVWA/LVwA/Dokumente/3_wirtschaft_kultur_verbrschutz_bau/309/4_landwirtschaftumwelt/402/bekanntmachungen/2020_10/1_1.pdf",
+      "references": [
+        "Nebenbestimmungen 3.12 und 3.13, Seite 9"
+      ],
+      "verification": "Primärquelle einer behördlichen Einzelfallentscheidung bestätigt 3 Jahre/Blitzschutz 5 Jahre, ersetzt aber keinen vollständigen aktuellen Normabgleich."
+    },
+    {
+      "id": "sh-gvs-service",
+      "title": "Kiel: Brandverhütungsschau durchführen",
+      "url": "https://www.kiel.de/de/politik_verwaltung/service/_leistung.php?id=223473156",
+      "references": [
+        "§ 23 Abs. 1 BrSchG",
+        "§§ 1 und 4 BVSVO"
+      ],
+      "verification": "Amtliche aktuelle Leistungsbeschreibung gelesen; keine zahlenmäßige Frist angegeben."
+    },
+    {
+      "id": "sh-building-law",
+      "title": "Schleswig-Holstein: Bauordnungsrecht",
+      "url": "https://www.schleswig-holstein.de/DE/landesregierung/themen/planen-bauen-wohnen/bauen/Bauordnungsrecht",
+      "references": [
+        "Verordnungen: PrüfVO"
+      ],
+      "verification": "Amtliche Linkübersicht, Stand 05.03.2026. Verlinkter juris-Volltext nicht abrufbar."
+    },
+    {
+      "id": "sh-tech",
+      "title": "PrüfVO Schleswig-Holstein, amtlicher Permalink",
+      "url": "https://www.gesetze-rechtsprechung.sh.juris.de/perma?j=BauPr%C3%BCfV_SH",
+      "references": [
+        "§§ 1, 2"
+      ],
+      "verification": "Volltextabruf Timeout. Neufassung 13.12.2023/GVOBl. 2024 S.29 als Kandidat; nicht die abgelöste Fassung 2021 verwenden."
+    },
+    {
+      "id": "sh-gmsh-2026",
+      "title": "Landesverordnung zur Übertragung der Durchführung von Brandverhütungsschauen auf die GMSH",
+      "url": "https://verkuendungsportal.schleswig-holstein.de/home/gvobl/veroeffentlichungen/2026/2026_11/2026-98_november10",
+      "references": [
+        "GVOBl. Schl.-H. 2026/98 vom 10.11.2026"
+      ],
+      "verification": "Amtliche Verkündungsseite bestätigt aktuelle Zuständigkeitsänderung; Sonderfall GMSH separat prüfen."
+    },
+    {
+      "id": "th-gvs",
+      "title": "Thüringer Verordnung über die Gefahrenverhütungsschau",
+      "url": "https://landesrecht.thueringen.de/bsth/document/jlr-GefVerhSchauVTHrahmen",
+      "references": [
+        "§§ 1 bis 3"
+      ],
+      "verification": "Amtlicher Link durch TLFKS bestätigt; Portal-Volltext nur JavaScript-Hinweis."
+    },
+    {
+      "id": "th-tlfks",
+      "title": "TLFKS: Gesetze und Verordnungen",
+      "url": "https://tlfks.de/infothek/downloads/gesetze-und-verordnungen",
+      "references": [
+        "ThürBKG 2024",
+        "GefVerhSchauV TH"
+      ],
+      "verification": "Amtliche Übersicht gelesen: neues ThürBKG seit 01.01.2025; alte Gesetzesparagrafen nicht ungeprüft übernehmen."
+    },
+    {
+      "id": "th-tech-original",
+      "title": "ThürTechPrüfVO, amtliche Erstverkündung GVBl. 2004 Nr.12",
+      "url": "https://parldok.thueringer-landtag.de/ParlDok/dokument/23047/gesetz-und-verordnungsblatt-nr-12-2004.pdf",
+      "references": [
+        "Seiten 585–586",
+        "§§ 1, 2"
+      ],
+      "verification": "Amtliche Erstverkündung gelesen; aktuelle konsolidierte Fassung separat abgleichen."
+    }
+  ],
+  "records": [
+    {
+      "code": "SL",
+      "name": "Saarland",
+      "fireInspection": {
+        "basis": "SBKG und Gefahrenverhütungsschau-Verordnung",
+        "section": "§ 35 SBKG; §§ 2, 3, 5, 6 Gefahrenverhütungsschau-Verordnung",
+        "scope": "§2-Objektkatalog: unter anderem Hochhäuser>22m, Verkaufsstätten>2000m², bestimmte Versammlungsstätten, Gaststätten>100Gastplätze, Beherbergung>12Betten, Industrie/Lager>1600m² oder Lagergut>7,5m, Garagen>1000m²; Einzelfallanordnungen möglich. Jeweils genaue Begriffsbestimmungen prüfen.",
+        "authority": "Gemeinde; Durchführung je nach Personal/Ausstattung; mögliche Beauftragung von Prüfsachverständigen für Brandschutz.",
+        "interval": {
+          "years": null,
+          "text": "Regelmäßig5Jahre; Krankenhäuser/Versammlungsstätten3Jahre. Gemeinde kann objektbezogen1–10Jahre festlegen; bei Krankenhäusern/Versammlungsstätten keine Verlängerung.",
+          "rules": [
+            {
+              "years": 5,
+              "kind": "Regelfrist"
+            },
+            {
+              "years": 3,
+              "kind": "Krankenhäuser und Versammlungsstätten"
+            },
+            {
+              "min_years": 1,
+              "max_years": 10,
+              "kind": "Objektbezogene Anpassung; Verlängerungsverbot beachten"
+            }
+          ]
+        },
+        "operator": "Duldung, Zutritt/Auskünfte und fristgerechte Mängelbeseitigung; eine behördliche Schau ist keine selbständig beauftragte Anlagenprüfung.",
+        "sourceIds": [
+          "sl-sbkg",
+          "sl-gvs"
+        ],
+        "status": "primary_current_text_verified_in_browser"
+      },
+      "technicalInspection": {
+        "basis": "TPrüfVO",
+        "section": "§ 1; § 2 Abs. 1 bis 5",
+        "status": "primary_verified",
+        "scope": "Aufgezählte Sonderbauten: Verkaufs-/Versammlungs-/Beherbergungsstätten, Krankenhäuser, bestimmte Heime, Hochhäuser, Mittel-/Großgaragen, Schulen; weitere Sonderbauten bei Einzelanordnung. Aufgezählte technische Anlagen mit Ausnahmen.",
+        "authority": "Anerkannte Prüfsachverständige; Bauaufsicht kann kürzere Fristen/zusätzliche Prüfungen anordnen.",
+        "interval": {
+          "years": 3,
+          "text": "Vor erster Inbetriebnahme der baulichen Anlage, unverzüglich nach wesentlicher technischer Änderung, wiederkehrend innerhalb von 3 Jahren."
+        },
+        "operator": "Bauherr/Betreiber veranlasst Prüfungen und hält Unterlagen bereit; Erst-/Änderungsberichte an Bauaufsicht, wiederkehrende Berichte mindestens 5 Jahre aufbewahren.",
+        "sourceIds": [
+          "sl-tech"
+        ]
+      }
+    },
+    {
+      "code": "SN",
+      "name": "Sachsen",
+      "fireInspection": {
+        "basis": "SächsBRKG; ergänzend SMI-Empfehlung 2016",
+        "section": "§ 22 SächsBRKG; Nummer 4 und Anlage 1 Empfehlung 2016",
+        "status": "primary_verified",
+        "scope": "Erhöhte Brand-/Explosionsgefahr oder Gefahr für zahlreiche Personen/unwiederbringliches Kulturgut; Waldflächen gesondert behandeln.",
+        "authority": "Gemeinde/örtliche Brandschutzbehörde; Feuerwehrpersonal mit erforderlicher Eignung, Unterstützung des Landkreises möglich.",
+        "interval": {
+          "years": null,
+          "text": "§ 22 schreibt regelmäßige Schau vor, keine einheitliche Jahreszahl. Empfehlung 2016 differenziert überwiegend 3 bzw. 5 Jahre nach Objektart; kommunale Festlegung und konkrete Gefahr beachten.",
+          "kind": "object_specific_recommendation"
+        },
+        "operator": "Eigentümer/Besitzer dulden die Schau, gewähren Zugang und erforderliche Einsicht/Auskünfte; behördliche Mängelfristen beachten.",
+        "sourceIds": [
+          "sn-brkg",
+          "sn-gvs-recommendation"
+        ]
+      },
+      "technicalInspection": {
+        "basis": "SächsTechPrüfVO",
+        "section": "§ 1; § 2 Abs. 1, 2, 4, 6 bis 8",
+        "status": "primary_verified",
+        "scope": "Bauordnungsrechtlich geforderte/brandschutzrechtlich geregelte Technik in den in § 1 genannten Sonderbauten, Mittel-/Großgaragen und bei Einzelanordnung. Lüftung, CO, Rauchabzug, Druckbelüftung, Löschung mit Ausnahme trockener Steigleitungen ohne Druckerhöhung, Brandmeldung/Alarmierung, Sicherheitsstrom.",
+        "authority": "Prüfsachverständige für technische Anlagen; Bauaufsicht kann Fristen verkürzen.",
+        "interval": {
+          "years": 3,
+          "text": "Vor erster technischer Inbetriebnahme, unverzüglich nach wesentlicher Änderung, wiederkehrend alle 3 Jahre."
+        },
+        "operator": "Bauherr/Betreiber beauftragt auf eigene Kosten, beseitigt gefährliche Mängel unverzüglich und sonstige in angemessener Frist; wiederkehrende Berichte mindestens 5 Jahre aufbewahren.",
+        "sourceIds": [
+          "sn-tech"
+        ]
+      }
+    },
+    {
+      "code": "ST",
+      "name": "Sachsen-Anhalt",
+      "fireInspection": {
+        "basis": "BrSchG und BrSiVO",
+        "section": "§ 19 BrSchG; §§ 1, 3, 4, 5 BrSiVO",
+        "status": "primary_verified",
+        "scope": "Brandsicherheitsschauobjekte nach Gefährdungskriterien; Anlage enthält Beispiele, die zuständige Behörde muss besondere Kriterien im Einzelfall prüfen.",
+        "authority": "Zuständige Brandschutzbehörde; nur Personen mit Befähigung als Brandschutzprüfer/in. Genaue Zuständigkeit nach aktueller BrSchG-Fassung abgleichen.",
+        "interval": {
+          "years": 5,
+          "text": "Abstand höchstens 5 Jahre; Verkürzung bei besonderer Gefährdung und zusätzliche Schau bei Mängelhinweisen. Andere Prüfzeiträume bleiben bestehen."
+        },
+        "operator": "Duldung, Teilnahme einer verantwortlichen betriebskundigen Person und Vorlage der erforderlichen Unterlagen; Mängel werden mit angemessener Frist angeordnet und nachkontrolliert.",
+        "sourceIds": [
+          "st-gvs"
+        ]
+      },
+      "technicalInspection": {
+        "basis": "TAnlVO",
+        "section": "§§ 1, 2",
+        "status": "primary_application_verified_norm_fulltext_pending",
+        "scope": "Technische Anlagen/Einrichtungen im normativ bestimmten Geltungsbereich; vollständige Gebäudekategorien und Sachverständigen-/Sachkundigenzuordnung noch anhand aktueller Norm prüfen.",
+        "authority": "Je Anlagenart anerkannte Prüfsachverständige oder Sachkundige.",
+        "interval": {
+          "years": null,
+          "candidate": "Regel 3 Jahre, Blitzschutz 5 Jahre; vor erster Inbetriebnahme und nach wesentlicher Änderung. Behördlicher Anwendungsfall bestätigt dies, Volltextabgleich steht aus."
+        },
+        "operator": "Prüfaufträge entsprechend Anlagenart und Genehmigungsauflagen veranlassen.",
+        "sourceIds": [
+          "st-tech",
+          "st-tech-application"
+        ]
+      }
+    },
+    {
+      "code": "SH",
+      "name": "Schleswig-Holstein",
+      "fireInspection": {
+        "basis": "BrSchG und BVSVO",
+        "section": "§ 23 BrSchG; § 4 BVSVO",
+        "status": "scope_primary_verified_interval_pending",
+        "scope": "Besonders brand-/explosionsgefährdete Anlagen oder mögliche Gefährdung zahlreicher Personen; Denkmale bei Erforderlichkeitsbezeichnung. Berg-/atomaufsichtlich ständig überwachte Anlagen ausgenommen laut amtlicher Leistungsbeschreibung.",
+        "authority": "Kreise und kreisfreie Städte; Sonderzuständigkeit GMSH nach Verordnung November 2026 berücksichtigen.",
+        "interval": {
+          "years": null,
+          "candidate": "6 Jahre; qualifizierter Erstfall unter Voraussetzungen 12 Jahre; Verkürzungen beachten. Aktuellen BVSVO-Volltext vor Freigabe verifizieren."
+        },
+        "operator": "Teilnahme selbst oder durch Vertretung; behördliche Mängelfristen und Nachschau. Amtswegige Maßnahme ersetzt andere Bau-/Brandschutzprüfungen nicht.",
+        "sourceIds": [
+          "sh-gvs-service",
+          "sh-gmsh-2026"
+        ]
+      },
+      "technicalInspection": {
+        "basis": "PrüfVO, Neufassung vom 13.12.2023",
+        "section": "§§ 1, 2",
+        "status": "primary_fulltext_pending",
+        "scope": "Normkatalog der Sonderbauten und bauordnungsrechtliche Erforderlichkeit prüfen; keine allgemeine Pflicht für jedes Gebäude.",
+        "authority": "Prüfsachverständige für technische Anlagen.",
+        "interval": {
+          "years": null,
+          "candidate": "Vor erster Nutzung, nach relevanten Änderungen und wiederkehrend mindestens alle 3 Jahre; nur nach Volltextabgleich automatisieren."
+        },
+        "operator": "Bauherr/Betreiber veranlasst normativ geforderte Prüfungen.",
+        "sourceIds": [
+          "sh-building-law",
+          "sh-tech"
+        ]
+      }
+    },
+    {
+      "code": "TH",
+      "name": "Thüringen",
+      "fireInspection": {
+        "basis": "ThürBKG und GefVerhSchauV TH",
+        "section": "GefVerhSchauV TH §§ 1 bis 3; aktuelle ThürBKG-Zuordnung prüfen",
+        "status": "primary_fulltext_pending",
+        "scope": "Gefährdungsabhängige bauliche Anlagen, differenzierte Ausnahmen; neue ThürBKG-Fassung seit 01.01.2025 beachten.",
+        "authority": "Zuständige Behörde/feuerwehrtechnische Bedienstete nach Gesetz und Verordnung; konkrete Zuständigkeit aktuell abgleichen.",
+        "interval": {
+          "years": null,
+          "candidate": "Behörde bestimmt Abstand; Abstände sollen 5 Jahre nicht überschreiten (§ 3 Abs. 1 Nr. 1). Soll-Regel nicht als starre allgemeine Betreiberfrist darstellen."
+        },
+        "operator": "Behördliche Durchführung und konkrete Anordnungen beachten; kein pauschaler selbst zu beauftragender 5-Jahresnachweis.",
+        "sourceIds": [
+          "th-gvs",
+          "th-tlfks"
+        ]
+      },
+      "technicalInspection": {
+        "basis": "ThürTechPrüfVO",
+        "section": "§§ 1, 2",
+        "status": "original_primary_verified_current_consolidation_pending",
+        "scope": "Verkaufs-/Versammlungs-/Beherbergungsstätten, Krankenhäuser, Hochhäuser, Mittel-/Großgaragen und Schulen nach Normabgrenzung; bauordnungsrechtlich geforderte oder hinsichtlich Brandschutz geregelte Anlagen.",
+        "authority": "Prüfsachverständige für technische Anlagen und Einrichtungen.",
+        "interval": {
+          "years": 3,
+          "text": "Amtliche Erstverkündung: vor erster Inbetriebnahme der baulichen Anlage, unverzüglich nach wesentlicher technischer Änderung, wiederkehrend innerhalb 3 Jahren.",
+          "currentness": "Aktuelle konsolidierte Fassung und Entfristung noch abgleichen."
+        },
+        "operator": "Bauherr/Betreiber veranlasst Prüfungen und stellt Hilfen/Unterlagen bereit.",
+        "sourceIds": [
+          "th-tech-original"
+        ]
+      }
+    }
+  ],
+  "unresolved": [
+    "Schleswig-Holstein: BVSVO-Fristen und PrüfVO-Neufassung 2023 im amtlichen Volltext prüfen; 2026-GMSH-Sonderzuständigkeit beachten.",
+    "Thüringen: aktuelles ThürBKG seit 2025; keine alten §20-Verweise übernehmen. GefVerhSchauV-Volltext und aktuelle ThürTechPrüfVO konsolidiert prüfen.",
+    "Sachsen-Anhalt: TAnlVO aktueller Volltext und genauer Gebäudekatalog/Sachkundigenumfang fehlen; behördlicher Anwendungsfall reicht nicht für vollständige Regelautomatisierung.",
+    "Historische sächsische BrVSchVO 1992 und Bergaufsichts-Richtlinie 1995 nicht als aktuelle allgemeine Rechtsgrundlage verwenden."
+  ]
+}

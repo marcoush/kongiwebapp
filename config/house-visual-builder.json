@@ -1,0 +1,30 @@
+{
+  "version": "2026-11-24.2",
+  "description": "Deterministic building illustration assembled from small, reusable CSS modules.",
+  "uses": {
+    "Mehrfamilienhaus": { "kind": "residential", "people": "family" },
+    "Bürogebäude": { "kind": "office", "people": "workplace" },
+    "Gewerbegebäude": { "kind": "commercial", "people": "workplace" },
+    "Gemischt genutztes Gebäude": { "kind": "mixed", "people": "mixed" },
+    "Sonstiges Gebäude": { "kind": "other", "people": "neutral" }
+  },
+  "floors": {
+    "1–2 Geschosse": { "segments": 2, "height": 68 },
+    "3–5 Geschosse": { "segments": 4, "height": 88 },
+    "6 oder mehr Geschosse": { "segments": 6, "height": 108 },
+    "Weiß ich nicht": { "segments": 2, "height": 68, "unknown": true }
+  },
+  "modules": {
+    "people": { "position": "directly_left_of_building" },
+    "commercial": { "shape": "attached_ground_floor_wing", "visible_when": "commercial_area_present" },
+    "garage": { "shape": "attached_basement", "visible_when": "underground_garage_present" },
+    "special_building": { "shape": "large_facade_letter", "letter": "S", "visible_when": "special_building_yes" },
+    "states_map": { "source_config": "config/germany-states-map.json", "highlight": "selected_state_polygon" }
+  },
+  "visual_style": {
+    "mode": "flat_outline",
+    "colors": "inherit_from_theme_with_muted_state_highlight",
+    "effects": "none",
+    "visible_copy": "none"
+  }
+}

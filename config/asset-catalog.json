@@ -1,0 +1,32 @@
+{
+  "version":"2026-11-23.2",
+  "scope":"Technische Anlagengruppen des PoC; kein vollständiges Anlagenkataster aller Gebäudetypen",
+  "classification_policy":"Bezeichnungen und Synonyme normalisieren; Vorhandensein, Erforderlichkeit und Prüfpflicht separat bewerten. Ein Synonymtreffer beweist keinen Anwendungsbereich.",
+  "assets":[
+    {"id":"lift","name":"Aufzug","aliases":["Aufzüge","Personenaufzug","Lastenaufzug","Fahrstuhl"],"rules":["DE-LIFT-INSPECTION"],"qualification":"Anlagentypabhängig ZÜS oder andere Prüfperson","guided_default":true},
+    {"id":"heating","name":"Heizungsanlage","aliases":["Heizung","Heizkessel","Wärmeerzeuger","Wärmepumpe","Fernwärmeübergabe"],"rules":["DE-HEATING-MAINTENANCE"],"qualification":"Fachkundige; Sonderanforderungen separat","guided_default":true},
+    {"id":"ventilation","name":"Lüftungsanlage","aliases":["RLT","Raumlufttechnik","Zu-/Abluft","Lüftungsgerät"],"rules":["state_technical","DE-HEATING-MAINTENANCE"],"qualification":"Je Anwendungsbereich Prüfsachverständige / Fachkundige","guided_default":true},
+    {"id":"garage_ventilation","name":"Tiefgaragenlüftung","aliases":["Garagenlüftung","TG-Lüftung","Garagenabluft"],"rules":["state_technical"],"requires":["garage.present","Garagentyp","Nutzfläche"],"qualification":"Nach Landesgrundlage"},
+    {"id":"co_warning","name":"CO-Warnanlage","aliases":["CO-Anlage","Kohlenmonoxidwarnanlage","CO-Messanlage"],"rules":["state_technical"],"requires":["Garagentyp","Nutzfläche","konkrete Ausführung"],"qualification":"Nach Landesgrundlage"},
+    {"id":"smoke_extraction","name":"Rauchabzugsanlage","aliases":["RWA","Rauch-Wärme-Abzug","Rauchabzug","Entrauchung"],"rules":["state_technical"],"variants":["natürlich","maschinell"],"qualification":"Prüfsachverständige nur bei entsprechendem Anwendungsbereich","guided_default":true},
+    {"id":"pressurization","name":"Druckbelüftungsanlage","aliases":["RDA","Rauchdruckanlage","Treppenraumdruckbelüftung"],"rules":["state_technical"],"qualification":"Nach Landesgrundlage"},
+    {"id":"safety_lighting","name":"Sicherheitsbeleuchtung","aliases":["Notbeleuchtung","Fluchtwegbeleuchtung","Rettungszeichenbeleuchtung"],"rules":["state_technical"],"qualification":"Sachverständigenprüfung und betriebliche Kontrollen getrennt","guided_default":true},
+    {"id":"safety_power","name":"Sicherheitsstromversorgung","aliases":["Notstrom","NEA","Netzersatzanlage","USV"],"rules":["state_technical","DE-ELECTRICAL"],"qualification":"Nach Funktion, Landesrecht und Arbeitgeberbezug; USV nicht automatisch Sicherheitsstrom"},
+    {"id":"fire_alarm","name":"Brandmeldeanlage","aliases":["BMA","Brandmeldung"],"rules":["state_technical"],"qualification":"Sachverständigenprüfung und Wartung getrennt"},
+    {"id":"alarm_voice","name":"Alarmierungsanlage","aliases":["SAA","Sprachalarmierung","ELA","Alarmanlage"],"rules":["state_technical"],"qualification":"Sicherheitsfunktion bestätigen; ELA nicht automatisch SAA"},
+    {"id":"automatic_extinguishing","name":"Selbsttätige Feuerlöschanlage","aliases":["Sprinkler","Sprinkleranlage","Gaslöschanlage","Wassernebelanlage"],"rules":["state_technical"],"qualification":"Nach Anlagenart und Landesgrundlage"},
+    {"id":"nonautomatic_extinguishing","name":"Nichtselbsttätige Feuerlöschanlage","aliases":["Wandhydrant","Wandhydrantenanlage","Steigleitung","Löschwasseranlage"],"rules":["state_technical"],"variants":["nass","trocken","mit/ohne Druckerhöhung"],"qualification":"Trockene Steigleitungen häufig gesondert oder ausgenommen; konkret prüfen"},
+    {"id":"electrical","name":"Elektrische Anlage","aliases":["Elektroanlage","Niederspannungsanlage","Elektroverteilung","NSHV"],"rules":["state_technical","DE-ELECTRICAL"],"qualification":"Prüfsachverständige und Elektrofachkraft nach Prüfgrundlage unterscheiden"},
+    {"id":"lightning_protection","name":"Blitzschutzanlage","aliases":["Blitzschutz","äußerer Blitzschutz"],"rules":["state_technical"],"qualification":"Nicht in allen Ländern Sachverständigenprüfung; Sachkundige und Intervalle gesondert"},
+    {"id":"fire_doors","name":"Brandschutztüren","aliases":["Feuerschutztüren","Feuerschutzabschlüsse","Brandschutztore","Rauchschutztür"],"rules":["DE-FIRE-DOORS"],"qualification":"Nach Zulassung/Prüfzeugnis und Herstellerangaben","guided_default":true},
+    {"id":"hold_open","name":"Feststellanlage","aliases":["FSA","Türfeststellanlage","Feststellvorrichtung"],"rules":["DE-FIRE-DOORS"],"qualification":"Eigenständige Zulassung und Prüf-/Wartungsanforderungen abgleichen"},
+    {"id":"powered_doors","name":"Kraftbetätigte Türen und Tore","aliases":["Garagentor","Rolltor","Sektionaltor","Automatiktür","Schiebetür"],"rules":["DE-POWERED-DOORS"],"qualification":"ASR-Sachkundige im Anwendungsbereich; privat nicht automatisch Arbeitsstättenrecht"},
+    {"id":"drinking_water","name":"Trinkwassererwärmung","aliases":["Warmwasser","Trinkwarmwasser","Trinkwasserinstallation","Warmwasserspeicher","Zirkulation"],"rules":["DE-LEGIONELLA","DE-HEATING-MAINTENANCE"],"qualification":"Laboruntersuchung von technischer Prüfung und Wartung unterscheiden"},
+    {"id":"portable_extinguishers","name":"Feuerlöscher","aliases":["Handfeuerlöscher","tragbare Feuerlöscher"],"rules":["DE-EXTINGUISHERS"],"qualification":"Fachkundige; keine bauaufsichtliche Sachverständigenprüfung"}
+  ],
+  "qualification_overrides":[
+    {"state":"BE","asset":"safety_lighting","qualification":"Sachkundige nach BetrVO§2Abs.5–6","step":"operator_and_fire_prevention","interval_years":3,"source_id":"be_tech_current"},
+    {"state":"BW","asset":"lightning_protection","qualification":"Sachkundige im Anwendungsbereich der VStättVO§37","step":"operator_and_fire_prevention","source_id":"bw_vstaett"}
+  ],
+  "unknown_asset_policy":"Originalbezeichnung behalten und zur fachlichen Zuordnung vorlegen; keine Anlage stillschweigend verwerfen oder frei erfundene Frist ergänzen."
+}

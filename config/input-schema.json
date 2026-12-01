@@ -1,0 +1,16 @@
+{
+  "version":"2026-11-23.2",
+  "fields":[
+    {"id":"object_name","type":"string","required":false},
+    {"id":"building_use","type":"enum","required":true},
+    {"id":"state","type":"german_state_code","required":true},
+    {"id":"above_ground_floors","type":"category","required":true,"unknown_allowed":true},
+    {"id":"special_building","type":"yes_no_unknown","required":true},
+    {"id":"garage","type":"presence_and_flexible_size","required":true,"default_present":false,"policy":"config/area-input-policy.json"},
+    {"id":"commercial","type":"presence_and_flexible_size","required":true,"default_present":false,"policy":"config/area-input-policy.json"},
+    {"id":"assets","type":"asset_list","required":false,"catalog":"config/asset-catalog.json"},
+    {"id":"asset_upload","type":"xlsx_or_csv","required":false,"max_bytes":5242880}
+  ],
+  "excluded_inputs":["construction_year","last_service_date","inspection_report_availability","maintenance_record_availability","responsibility_organization"],
+  "unknown_case_policy":"Keine Fristen-/Genehmigungsstichtage aus fehlenden Daten ableiten; objektspezifische Rückfragen gehören in die vertiefte Analyse."
+}
